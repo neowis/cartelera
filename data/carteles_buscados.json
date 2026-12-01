@@ -2653,11 +2653,11 @@
 },
 "cima conversa fuera de campo edadismo y genero en el audiovisual|": {
 "url": "",
-"t": "2026-11-23"
+"t": "2026-12-01"
 },
 "milagro|": {
 "url": "",
-"t": "2026-11-23"
+"t": "2026-12-01"
 },
 "queercinemad seis meses en el edificio rosa con azul|": {
 "url": "",
@@ -3053,7 +3053,7 @@
 },
 "espantapajaros scarecrow|jerry schatzberg": {
 "url": "",
-"t": "2026-11-23"
+"t": "2026-12-01"
 },
 "fargo|ethan coen joel coen": {
 "url": "https://image.tmdb.org/t/p/w780/e25EHAVCA16rnbeAYl8qrSrc942.jpg",
@@ -3482,6 +3482,26 @@
 "fatherland|pawel pawlikowski": {
 "url": "https://image.tmdb.org/t/p/w780/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
 "t": "2026-11-30"
+},
+"mil y una|clarisa navas": {
+"url": "https://image.tmdb.org/t/p/w780/eDEH0UskbrTEOXgDk6H1k0btWUz.jpg",
+"t": "2026-12-01"
+},
+"hielo de los suyos|": {
+"url": "",
+"t": "2026-12-01"
+},
+"en el nombre de otro|": {
+"url": "",
+"t": "2026-12-01"
+},
+"ink|": {
+"url": "https://image.tmdb.org/t/p/w780/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
+"t": "2026-12-01"
+},
+"gremlins|joe dante": {
+"url": "https://image.tmdb.org/t/p/w780/73Lf0JYHyWyZQGu04wvzzM3hh0l.jpg",
+"t": "2026-12-01"
 }
 },
 "sonidos opticos": {
@@ -3759,7 +3779,7 @@
 "cima conversa fuera de campo edadismo y genero en el audiovisual": {
 "url": "",
 "fuente": "",
-"t": "2026-11-23",
+"t": "2026-12-01",
 "titulo": "CIMA Conversa: Fuera de campo, Edadismo y género en el audiovisual",
 "tmdb": true,
 "v": 3
@@ -3999,7 +4019,7 @@
 "espantapajaros scarecrow": {
 "url": "",
 "fuente": "",
-"t": "2026-11-23",
+"t": "2026-12-01",
 "titulo": "Espantapájaros (Scarecrow)",
 "tmdb": true,
 "v": 3
@@ -4201,6 +4221,14 @@
 "fuente": "",
 "t": "2026-11-28",
 "titulo": "Disonancia + Espejismos + Coloquio – Cine y Derechos Humanos 2026",
+"tmdb": true,
+"v": 3
+},
+"en el nombre de otro": {
+"url": "",
+"fuente": "",
+"t": "2026-12-01",
+"titulo": "En el nombre de otro",
 "tmdb": true,
 "v": 3
 }

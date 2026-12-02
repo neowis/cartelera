@@ -3847,5 +3847,43 @@
 "d": "2026-12-01",
 "anio": "2026",
 "v": 3
+},
+"https://www.academiadecine.com/actividades/obsession/": {
+"t": "Noticias. Estrenos. Festivales. Ciclos. Rodajes. Biblioteca. Coworking. Somos la Academia de las Artes y las Ciencias Cinematográficas.",
+"d": "2026-12-02"
+},
+"https://www.cinetecamadrid.com/programacion/los-muppets-0": {
+"t": "",
+"d": "2026-12-02"
+},
+"https://www.ecartelera.com/peliculas/i-want-your-sex/": {
+"t": "Toda la información sobre 'I Want Your Sex' (2026): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'I Want Your Sex'",
+"d": "2026-12-02"
+},
+"https://www.golem.es/golem/pelicula/Club-Kid-(V.O.S.E.)": {
+"t": "",
+"d": "2026-12-02"
+},
+"https://www.golem.es/golem/pelicula/Forqué.-El-oficio-de-hacer-cine": {
+"t": "",
+"d": "2026-12-02"
+},
+"tmdb|muppets|": {
+"t": "Durante sus vacaciones en Los Ángeles, Walter, el fan número uno de los Teleñecos, y sus amigos Gary (Jason Segel) y Mary (Amy Adams) descubren que el petrolero Tex Richman (Chris Cooper) planea demoler el Teatro de los Teleñecos para perforar el solar y extraer el petróleo que se halla debajo. Para montar el Show más espectacular de los Teleñecos y recaudar los 10 millones de dólares necesarios para salvar el teatro, Walter, Mary y Gary buscan a la Rana Gustavo y a los Teleñecos: Fozzie trabaja en un casino de Reno con la banda de los Moopets, Peggy trabaja para Vogue como una diseñadora de tallas grandes, Animal ha ingresado en una clínica de Santa Bárbara para aprender a controlar su ira,",
+"d": "2026-12-02",
+"anio": "2011",
+"v": 3
+},
+"tmdb|forque el oficio de hacer cine|": {
+"t": "Un recorrido por la trayectoria de José María Forqué a través de su propia voz y de los recuerdos de actores y cineastas que trabajaron con él. El documental revisita sus películas, su aportación a la comedia y la televisión y el oficio de un director cuya figura quedó a menudo eclipsada por otros nombres del cine español.",
+"d": "2026-12-02",
+"anio": "2026",
+"v": 3
+},
+"tmdb|obsession|": {
+"t": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla.",
+"d": "2026-12-02",
+"anio": "2026",
+"v": 3
 }
 }

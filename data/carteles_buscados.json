@@ -3638,6 +3638,58 @@
 "invencion de hugo|": {
 "url": "https://image.tmdb.org/t/p/w780/wgiscmtnwuMrj8Ts7qCqp8pSrOm.jpg",
 "t": "2026-12-04"
+},
+"animacion de estonia clasicos deliciosos para peques|": {
+"url": "",
+"t": "2026-12-04"
+},
+"differenza tra otto e nove|edoardo palma": {
+"url": "",
+"t": "2026-12-04"
+},
+"storie per sandro|giacomo boeri": {
+"url": "https://image.tmdb.org/t/p/w780/rwYNv2cOi308K9f5cRAeKjEAODa.jpg",
+"t": "2026-12-04"
+},
+"dal mio punto di vista|roberto marra": {
+"url": "https://image.tmdb.org/t/p/w780/oQalsmaVkiml9JjHY6lqFqIwE2K.jpg",
+"t": "2026-12-04"
+},
+"in un battito|giovanni troilo": {
+"url": "https://image.tmdb.org/t/p/w780/cuYB8P1i9iySjMop9HJaGlMywE6.jpg",
+"t": "2026-12-04"
+},
+"still game|riccardo denaro": {
+"url": "",
+"t": "2026-12-04"
+},
+"aspettando mr hyde|donatella romani y roberto amato": {
+"url": "",
+"t": "2026-12-04"
+},
+"mut il cuet e il vuarp|christian canderan": {
+"url": "",
+"t": "2026-12-04"
+},
+"herencia de flora|augusto tamayo san roman": {
+"url": "https://image.tmdb.org/t/p/w780/qgx3utvNIDJdfl6lhBIPANu9gl.jpg",
+"t": "2026-12-04"
+},
+"raiz|franco garcia becerra": {
+"url": "https://image.tmdb.org/t/p/w780/zzxvr6HNyJulLQgFtGRcpXYOmld.jpg",
+"t": "2026-12-04"
+},
+"fuga|mary jimenez y benedicte lienard": {
+"url": "https://image.tmdb.org/t/p/w780/9YAuC9iEMAHFIvxFLzPHEpRwmz.jpg",
+"t": "2026-12-04"
+},
+"corazon del lobo|francisco j lombardi": {
+"url": "https://image.tmdb.org/t/p/w780/5UJEZkSp9G58KXgyHtQFnmRTmah.jpg",
+"t": "2026-12-04"
+},
+"islandia|ina mayushin": {
+"url": "https://image.tmdb.org/t/p/w780/2KWmpLtyl6V5lngaRAZRIcW5n8A.jpg",
+"t": "2026-12-04"
 }
 },
 "sonidos opticos": {
@@ -4469,6 +4521,46 @@
 "fuente": "",
 "t": "2026-12-04",
 "titulo": "Escribir en imágenes: Conversaciones sobre el cine sensorial de Pablo Berger",
+"tmdb": true,
+"v": 3
+},
+"animacion de estonia clasicos deliciosos para peques": {
+"url": "",
+"fuente": "",
+"t": "2026-12-04",
+"titulo": "Animación de Estonia: Clásicos deliciosos para peques",
+"tmdb": true,
+"v": 3
+},
+"differenza tra otto e nove": {
+"url": "",
+"fuente": "",
+"t": "2026-12-04",
+"titulo": "La differenza tra otto e nove",
+"tmdb": true,
+"v": 3
+},
+"still game": {
+"url": "",
+"fuente": "",
+"t": "2026-12-04",
+"titulo": "Still Game",
+"tmdb": true,
+"v": 3
+},
+"aspettando mr hyde": {
+"url": "",
+"fuente": "",
+"t": "2026-12-04",
+"titulo": "Aspettando Mr. Hyde",
+"tmdb": true,
+"v": 3
+},
+"mut il cuet e il vuarp": {
+"url": "",
+"fuente": "",
+"t": "2026-12-04",
+"titulo": "Il mut, il çuet e il vuarp",
 "tmdb": true,
 "v": 3
 }

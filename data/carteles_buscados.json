@@ -2813,7 +2813,7 @@
 },
 "silvia criatura|": {
 "url": "",
-"t": "2026-11-26"
+"t": "2026-12-04"
 },
 "que cojones es un hombre|": {
 "url": "https://image.tmdb.org/t/p/w780/4dDPSYlsHoERfzKKgEkSrAuoZZ1.jpg",
@@ -2837,7 +2837,7 @@
 },
 "distant voices still lives voces distantes|": {
 "url": "",
-"t": "2026-11-26"
+"t": "2026-12-04"
 },
 "miracolo a milano|": {
 "url": "https://image.tmdb.org/t/p/w780/cJXH484VN7zQIsZm3A6AkXdABSD.jpg",
@@ -2857,23 +2857,23 @@
 },
 "inauguracion viva carmen daughters of the late colonel|": {
 "url": "",
-"t": "2026-11-26"
+"t": "2026-12-04"
 },
 "amor azar y otras anomalias priit y olga parn|": {
 "url": "",
-"t": "2026-11-26"
+"t": "2026-12-04"
 },
 "trazando el camino|": {
 "url": "",
-"t": "2026-11-26"
+"t": "2026-12-04"
 },
 "contemporaneos nuevas voces|": {
 "url": "",
-"t": "2026-11-26"
+"t": "2026-12-04"
 },
 "cuando el guion impulsa la tecnologia seminario impartido por priit y olga parn|": {
 "url": "",
-"t": "2026-11-26"
+"t": "2026-12-04"
 },
 "mu ki ra|": {
 "url": "https://image.tmdb.org/t/p/w780/arJSTCDZ1Q34c6aXZxZJF9XuhhQ.jpg",
@@ -2881,15 +2881,15 @@
 },
 "panorama de animacion espanola animario 26|": {
 "url": "",
-"t": "2026-11-26"
+"t": "2026-12-04"
 },
 "ulo pikkov objetos contra el olvido|": {
 "url": "",
-"t": "2026-11-26"
+"t": "2026-12-04"
 },
 "contemporaneos cuerpos instintos y otros monstruos|": {
 "url": "",
-"t": "2026-11-26"
+"t": "2026-12-04"
 },
 "o filho da puta|": {
 "url": "https://image.tmdb.org/t/p/w780/pFfpxHWCgYzAhXbom2zzhrtryzt.jpg",
@@ -2901,15 +2901,15 @@
 },
 "clasicos deliciosos para peques|": {
 "url": "",
-"t": "2026-11-26"
+"t": "2026-12-04"
 },
 "mirando al futuro|": {
 "url": "",
-"t": "2026-11-26"
+"t": "2026-12-04"
 },
 "clausura blaise cuatro perros|": {
 "url": "",
-"t": "2026-11-26"
+"t": "2026-12-04"
 },
 "tren de sombras coloquio con carla simon|": {
 "url": "",
@@ -3197,7 +3197,7 @@
 },
 "mi calle 1960 y mesa redonda|": {
 "url": "",
-"t": "2026-11-26"
+"t": "2026-12-04"
 },
 "presentacion de las residencias de cine 2026 centro residencias artisticas cineteca|": {
 "url": "",
@@ -3618,6 +3618,26 @@
 "historias que nos unen|": {
 "url": "",
 "t": "2026-12-03"
+},
+"herencia de flora raiz|": {
+"url": "",
+"t": "2026-12-04"
+},
+"fuga el corazon del lobo islandia|": {
+"url": "",
+"t": "2026-12-04"
+},
+"escribir en imagenes conversaciones sobre el cine sensorial de pablo berger|": {
+"url": "",
+"t": "2026-12-04"
+},
+"ex machina|": {
+"url": "https://image.tmdb.org/t/p/w780/mQohkAkV1m7yT43UnYkgvmyKUoa.jpg",
+"t": "2026-12-04"
+},
+"invencion de hugo|": {
+"url": "https://image.tmdb.org/t/p/w780/wgiscmtnwuMrj8Ts7qCqp8pSrOm.jpg",
+"t": "2026-12-04"
 }
 },
 "sonidos opticos": {
@@ -4031,7 +4051,7 @@
 "amor azar y otras anomalias priit y olga parn": {
 "url": "",
 "fuente": "",
-"t": "2026-11-26",
+"t": "2026-12-04",
 "titulo": "Amor, azar y otras anomalías: Priit y Olga Pärn",
 "tmdb": true,
 "v": 3
@@ -4039,7 +4059,7 @@
 "trazando el camino": {
 "url": "",
 "fuente": "",
-"t": "2026-11-26",
+"t": "2026-12-04",
 "titulo": "Trazando el camino",
 "tmdb": true,
 "v": 3
@@ -4047,7 +4067,7 @@
 "contemporaneos nuevas voces": {
 "url": "",
 "fuente": "",
-"t": "2026-11-26",
+"t": "2026-12-04",
 "titulo": "Contemporáneos: Nuevas voces",
 "tmdb": true,
 "v": 3
@@ -4055,7 +4075,7 @@
 "cuando el guion impulsa la tecnologia seminario impartido por priit y olga parn": {
 "url": "",
 "fuente": "",
-"t": "2026-11-26",
+"t": "2026-12-04",
 "titulo": "Cuando el guion impulsa la tecnología: Seminario impartido por Priit y Olga Pärn",
 "tmdb": true,
 "v": 3
@@ -4063,7 +4083,7 @@
 "panorama de animacion espanola animario 26": {
 "url": "",
 "fuente": "",
-"t": "2026-11-26",
+"t": "2026-12-04",
 "titulo": "Panorama de animación española / ANIMARIO 26",
 "tmdb": true,
 "v": 3
@@ -4071,7 +4091,7 @@
 "ulo pikkov objetos contra el olvido": {
 "url": "",
 "fuente": "",
-"t": "2026-11-26",
+"t": "2026-12-04",
 "titulo": "Ülo Pikkov: Objetos contra el olvido",
 "tmdb": true,
 "v": 3
@@ -4079,7 +4099,7 @@
 "contemporaneos cuerpos instintos y otros monstruos": {
 "url": "",
 "fuente": "",
-"t": "2026-11-26",
+"t": "2026-12-04",
 "titulo": "Contemporáneos: Cuerpos, instintos y otros monstruos",
 "tmdb": true,
 "v": 3
@@ -4087,7 +4107,7 @@
 "clasicos deliciosos para peques": {
 "url": "",
 "fuente": "",
-"t": "2026-11-26",
+"t": "2026-12-04",
 "titulo": "Clásicos deliciosos para peques",
 "tmdb": true,
 "v": 3
@@ -4095,7 +4115,7 @@
 "mirando al futuro": {
 "url": "",
 "fuente": "",
-"t": "2026-11-26",
+"t": "2026-12-04",
 "titulo": "Mirando al futuro",
 "tmdb": true,
 "v": 3
@@ -4231,7 +4251,7 @@
 "mi calle 1960 y mesa redonda": {
 "url": "",
 "fuente": "",
-"t": "2026-11-26",
+"t": "2026-12-04",
 "titulo": "Mi calle (1960) y mesa redonda",
 "tmdb": true,
 "v": 3
@@ -4425,6 +4445,30 @@
 "fuente": "",
 "t": "2026-12-03",
 "titulo": "Historias que nos unen",
+"tmdb": true,
+"v": 3
+},
+"herencia de flora raiz": {
+"url": "",
+"fuente": "",
+"t": "2026-12-04",
+"titulo": "La herencia de Flora/Raíz",
+"tmdb": true,
+"v": 3
+},
+"fuga el corazon del lobo islandia": {
+"url": "",
+"fuente": "",
+"t": "2026-12-04",
+"titulo": "Fuga/El corazón del lobo/Islandia",
+"tmdb": true,
+"v": 3
+},
+"escribir en imagenes conversaciones sobre el cine sensorial de pablo berger": {
+"url": "",
+"fuente": "",
+"t": "2026-12-04",
+"titulo": "Escribir en imágenes: Conversaciones sobre el cine sensorial de Pablo Berger",
 "tmdb": true,
 "v": 3
 }

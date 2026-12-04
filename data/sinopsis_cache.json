@@ -413,7 +413,7 @@
 },
 "https://www.cinetecamadrid.com/programacion/colores-primarios": {
 "t": "",
-"d": "2026-11-03"
+"d": "2026-12-04"
 },
 "https://www.cinetecamadrid.com/programacion/corren-las-liebres": {
 "t": "",
@@ -825,7 +825,7 @@
 },
 "https://www.golem.es/golem/pelicula/La-bola-negra": {
 "t": "",
-"d": "2026-11-03"
+"d": "2026-12-04"
 },
 "https://www.golem.es/golem/pelicula/La-vida-de-una-mujer-(V.O.S.E.)": {
 "t": "",
@@ -833,7 +833,7 @@
 },
 "https://www.golem.es/golem/pelicula/La-voz-quebrada": {
 "t": "",
-"d": "2026-11-03"
+"d": "2026-12-04"
 },
 "https://www.golem.es/golem/pelicula/Los-niños-están-bien-(V.O.S.E.)": {
 "t": "",
@@ -1008,7 +1008,7 @@
 },
 "tmdb|carn|": {
 "t": "",
-"d": "2026-11-03",
+"d": "2026-12-04",
 "anio": "2025",
 "v": 3
 },
@@ -1123,9 +1123,9 @@
 "v": 3
 },
 "tmdb|hermanas|": {
-"t": "",
-"d": "2026-11-03",
-"anio": "",
+"t": "El azar de la naturaleza quiso que dos hermanas gemelas siamesas vivieran con sus cuerpos unidos varios años, concretamente hasta la adolescencia. La ciencia, gracias a una complicada intervención quirúrgica, las separará. Mientras la una es una persona amable y dulce, la otra es todo lo contrario: lunática y demente. El problema es que nunca sabes a quién tienes delante.",
+"d": "2026-12-04",
+"anio": "1973",
 "v": 3
 },
 "tmdb|tree of knowledge|": {
@@ -1204,14 +1204,14 @@
 "v": 3
 },
 "tmdb|rose|": {
-"t": "",
-"d": "2026-11-03",
-"anio": "",
+"t": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers’ suspicions about his identity grow and they force a reckoning.",
+"d": "2026-12-04",
+"anio": "2026",
 "v": 3
 },
 "tmdb|colores primarios|": {
 "t": "",
-"d": "2026-11-03",
+"d": "2026-12-04",
 "anio": "2020",
 "v": 3
 },
@@ -1463,31 +1463,31 @@
 },
 "tmdb|andrzej zulawski el amor sin limites|": {
 "t": "",
-"d": "2026-11-03",
+"d": "2026-12-04",
 "anio": "",
 "v": 3
 },
 "tmdb|cine chino del nuevo milenio|": {
 "t": "",
-"d": "2026-11-03",
+"d": "2026-12-04",
 "anio": "",
 "v": 3
 },
 "tmdb|prevencion del duelo complicado|": {
 "t": "",
-"d": "2026-11-03",
+"d": "2026-12-04",
 "anio": "",
 "v": 3
 },
 "tmdb|mejores peliculas de la historia del cine|": {
 "t": "",
-"d": "2026-11-03",
+"d": "2026-12-04",
 "anio": "",
 "v": 3
 },
 "tmdb|soledad no deseada|": {
 "t": "",
-"d": "2026-11-03",
+"d": "2026-12-04",
 "anio": "",
 "v": 3
 },
@@ -1588,7 +1588,7 @@
 },
 "https://www.golem.es/golem/pelicula/Ruega-por-nosotras": {
 "t": "",
-"d": "2026-11-03"
+"d": "2026-12-04"
 },
 "https://www.golem.es/golem/pelicula/Ruega-por-nosotras-(OCAP)": {
 "t": "",
@@ -4082,6 +4082,42 @@
 "t": "",
 "d": "2026-12-03",
 "anio": "",
+"v": 3
+},
+"https://www.academiadecine.com/actividades/escribir-en-imagenes-conversaciones-sobre-el-cine-sensorial-de-pablo-berger/": {
+"t": "Noticias. Estrenos. Festivales. Ciclos. Rodajes. Biblioteca. Coworking. Somos la Academia de las Artes y las Ciencias Cinematográficas.",
+"d": "2026-12-04"
+},
+"https://www.circulobellasartes.com/ciclos-cine/peliculas/fuga-el-corazon-del-lobo-islandia/": {
+"t": "",
+"d": "2026-12-04"
+},
+"https://www.circulobellasartes.com/ciclos-cine/peliculas/la-herencia-de-flora-raiz/": {
+"t": "",
+"d": "2026-12-04"
+},
+"tmdb|herencia de flora raiz|": {
+"t": "",
+"d": "2026-12-04",
+"anio": "",
+"v": 3
+},
+"tmdb|fuga el corazon del lobo islandia|": {
+"t": "",
+"d": "2026-12-04",
+"anio": "",
+"v": 3
+},
+"tmdb|escribir en imagenes conversaciones sobre el cine sensorial de pablo berger|": {
+"t": "",
+"d": "2026-12-04",
+"anio": "",
+"v": 3
+},
+"tmdb|ex machina|": {
+"t": "Nathan, un programador multimillonario con fama de ermitaño, selecciona a Caleb, un joven empleado de su empresa, para que pase una semana con él en un lugar remoto en las montañas con el objetivo de realizar un test en el que está involucrada su última creación: Ava, un robot-mujer en el que la inteligencia artificial lo es todo.",
+"d": "2026-12-04",
+"anio": "2015",
 "v": 3
 }
 }

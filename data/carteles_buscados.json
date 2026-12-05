@@ -2,7 +2,7 @@
 "cine chino del nuevo milenio": {
 "url": "",
 "fuente": "",
-"t": "2026-11-27",
+"t": "2026-12-05",
 "titulo": "Cine chino del nuevo milenio",
 "tmdb": true,
 "v": 3
@@ -33,7 +33,7 @@
 "mejores peliculas de la historia del cine": {
 "url": "",
 "fuente": "",
-"t": "2026-11-27",
+"t": "2026-12-05",
 "titulo": "Las mejores películas de la historia del cine",
 "tmdb": true,
 "v": 3
@@ -41,7 +41,7 @@
 "soledad no deseada": {
 "url": "",
 "fuente": "",
-"t": "2026-11-27",
+"t": "2026-12-05",
 "titulo": "Soledad No Deseada",
 "tmdb": true,
 "v": 3
@@ -63,7 +63,7 @@
 "prevencion del duelo complicado": {
 "url": "",
 "fuente": "",
-"t": "2026-11-27",
+"t": "2026-12-05",
 "titulo": "Prevención del duelo complicado",
 "tmdb": true,
 "v": 3
@@ -87,7 +87,7 @@
 "andrzej zulawski el amor sin limites": {
 "url": "",
 "fuente": "",
-"t": "2026-11-27",
+"t": "2026-12-05",
 "titulo": "Andrzej Zulawski, El amor sin límites",
 "tmdb": true,
 "v": 3
@@ -1961,7 +1961,7 @@
 },
 "andrzej zulawski el amor sin limites|": {
 "url": "",
-"t": "2026-11-27"
+"t": "2026-12-05"
 },
 "shrek 2|": {
 "url": "https://image.tmdb.org/t/p/w780/knRt4E8KyfwEv0SVu9LsLvD28IQ.jpg",
@@ -1977,19 +1977,19 @@
 },
 "cine chino del nuevo milenio|": {
 "url": "",
-"t": "2026-11-27"
+"t": "2026-12-05"
 },
 "prevencion del duelo complicado|": {
 "url": "",
-"t": "2026-11-27"
+"t": "2026-12-05"
 },
 "mejores peliculas de la historia del cine|": {
 "url": "",
-"t": "2026-11-27"
+"t": "2026-12-05"
 },
 "soledad no deseada|": {
 "url": "",
-"t": "2026-11-27"
+"t": "2026-12-05"
 },
 "memoria es nuestra|": {
 "url": "https://image.tmdb.org/t/p/w780/9DU1kj47uZBtEWDUV3qffpr4x17.jpg",
@@ -2925,7 +2925,7 @@
 },
 "mailin the spiral|": {
 "url": "",
-"t": "2026-11-27"
+"t": "2026-12-05"
 },
 "being heumann|": {
 "url": "https://image.tmdb.org/t/p/w780/2NcNYzSD436UlV7Ar8D2Fr5790.jpg",
@@ -2981,11 +2981,11 @@
 },
 "conciertos sabe sao nuevos territorios marwan|": {
 "url": "",
-"t": "2026-11-27"
+"t": "2026-12-05"
 },
 "entrevista a marwan conciertos alba lamerced angela gonzalez nuevos territorios|": {
 "url": "",
-"t": "2026-11-27"
+"t": "2026-12-05"
 },
 "mulholland drive|david lynch": {
 "url": "https://image.tmdb.org/t/p/w780/kLpwkbimTwTbsYixCO3eAdNCQJ8.jpg",
@@ -3221,11 +3221,11 @@
 },
 "cortometraje el adios largometraje viaje al cuarto de una madre cima 20 anos|": {
 "url": "",
-"t": "2026-11-27"
+"t": "2026-12-05"
 },
 "cortometraje la boda largometraje los ninos salvajes cima 20 anos|": {
 "url": "",
-"t": "2026-11-27"
+"t": "2026-12-05"
 },
 "hogar dulce hogar|": {
 "url": "https://image.tmdb.org/t/p/w780/9M12JkC0IhsGRNSBTBRH4LxX0hL.jpg",
@@ -3253,11 +3253,11 @@
 },
 "sonata|": {
 "url": "",
-"t": "2026-11-27"
+"t": "2026-12-05"
 },
 "perdida de equilibrio|": {
 "url": "",
-"t": "2026-11-27"
+"t": "2026-12-05"
 },
 "telenecos en cuento de navidad|": {
 "url": "https://image.tmdb.org/t/p/w780/2uhkXuYx2V8epfkoS9CzoPsFNAH.jpg",
@@ -3690,6 +3690,30 @@
 "islandia|ina mayushin": {
 "url": "https://image.tmdb.org/t/p/w780/2KWmpLtyl6V5lngaRAZRIcW5n8A.jpg",
 "t": "2026-12-04"
+},
+"vuelo de la paloma|": {
+"url": "https://image.tmdb.org/t/p/w780/vmCoUhUe5BDG3tfjkEVzeUdxC6M.jpg",
+"t": "2026-12-05"
+},
+"tirano banderas|": {
+"url": "https://image.tmdb.org/t/p/w780/aqkbZqmW7Vwkp9OnidyM1u3CKsF.jpg",
+"t": "2026-12-05"
+},
+"divinas palabras|": {
+"url": "",
+"t": "2026-12-05"
+},
+"truchas|": {
+"url": "https://image.tmdb.org/t/p/w780/7hzEG7NJnKYAurCl9jQMZEpIXiO.jpg",
+"t": "2026-12-05"
+},
+"noche mas larga|": {
+"url": "",
+"t": "2026-12-05"
+},
+"invasio dels barbars|vicent monsonis": {
+"url": "https://image.tmdb.org/t/p/w780/a3mzC5xB7ipXx3jEgrGPFHs3Ynv.jpg",
+"t": "2026-12-05"
 }
 },
 "sonidos opticos": {
@@ -4335,7 +4359,7 @@
 "cortometraje el adios largometraje viaje al cuarto de una madre cima 20 anos": {
 "url": "",
 "fuente": "",
-"t": "2026-11-27",
+"t": "2026-12-05",
 "titulo": "Cortometraje: El adiós + Largometraje: Viaje al cuarto de una madre – CIMA 20 años",
 "tmdb": true,
 "v": 3
@@ -4343,7 +4367,7 @@
 "cortometraje la boda largometraje los ninos salvajes cima 20 anos": {
 "url": "",
 "fuente": "",
-"t": "2026-11-27",
+"t": "2026-12-05",
 "titulo": "Cortometraje: La boda + Largometraje: Los niños salvajes – CIMA 20 años",
 "tmdb": true,
 "v": 3
@@ -4561,6 +4585,14 @@
 "fuente": "",
 "t": "2026-12-04",
 "titulo": "Il mut, il çuet e il vuarp",
+"tmdb": true,
+"v": 3
+},
+"divinas palabras": {
+"url": "",
+"fuente": "",
+"t": "2026-12-05",
+"titulo": "Divinas palabras",
 "tmdb": true,
 "v": 3
 }

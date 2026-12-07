@@ -3718,6 +3718,50 @@
 "i am not a witch|": {
 "url": "https://image.tmdb.org/t/p/w780/tWkbuUHugbckItwcyCf8uq1utOJ.jpg",
 "t": "2026-12-07"
+},
+"kinra|marco panatonic": {
+"url": "https://image.tmdb.org/t/p/w780/vsoKrN6TCfvjQQjuVBAEpzvKI9J.jpg",
+"t": "2026-12-07"
+},
+"un mundo para julius|rossana diaz costa": {
+"url": "https://image.tmdb.org/t/p/w780/tcXyHceQxSvViCKgI8XvGV8rDqp.jpg",
+"t": "2026-12-07"
+},
+"cuentos inmorales|jose carlos huayhuaca augusto tamayo san roman pili flores guerra y francisco j lombardi": {
+"url": "https://image.tmdb.org/t/p/w780/7avkPYSXPhl2G0FH4lLQozWo1Pl.jpg",
+"t": "2026-12-07"
+},
+"ashima ashima|liu qiong": {
+"url": "",
+"t": "2026-12-07"
+},
+"chinatown cha cha nuren shijie|luka yuanyuan yang": {
+"url": "",
+"t": "2026-12-07"
+},
+"long shot lao qiang|gao peng": {
+"url": "",
+"t": "2026-12-07"
+},
+"carefree days xiaoyao you|liang ming": {
+"url": "",
+"t": "2026-12-07"
+},
+"pegasus feichi rensheng|han han": {
+"url": "",
+"t": "2026-12-07"
+},
+"story about fire ran bi wa|li wenyu": {
+"url": "",
+"t": "2026-12-07"
+},
+"primavera en un pueblo pequeno xiaocheng zhi chun|fei mu": {
+"url": "",
+"t": "2026-12-07"
+},
+"we are aliens|kohei kadowaki": {
+"url": "https://image.tmdb.org/t/p/w780/kAdUvzdNEgacFJ8O35uA64wl2Q1.jpg",
+"t": "2026-12-07"
 }
 },
 "sonidos opticos": {
@@ -4597,6 +4641,62 @@
 "fuente": "",
 "t": "2026-12-05",
 "titulo": "Divinas palabras",
+"tmdb": true,
+"v": 3
+},
+"ashima ashima": {
+"url": "",
+"fuente": "",
+"t": "2026-12-07",
+"titulo": "Ashima (阿诗玛, Āshīmǎ)",
+"tmdb": true,
+"v": 3
+},
+"chinatown cha cha nuren shijie": {
+"url": "",
+"fuente": "",
+"t": "2026-12-07",
+"titulo": "Chinatown Cha-Cha (女人世界, Nǚrén Shìjiè)",
+"tmdb": true,
+"v": 3
+},
+"long shot lao qiang": {
+"url": "",
+"fuente": "",
+"t": "2026-12-07",
+"titulo": "A Long Shot (老枪, Lǎo Qiāng)",
+"tmdb": true,
+"v": 3
+},
+"carefree days xiaoyao you": {
+"url": "",
+"fuente": "",
+"t": "2026-12-07",
+"titulo": "Carefree Days (逍遥游, Xiāoyáo Yóu)",
+"tmdb": true,
+"v": 3
+},
+"pegasus feichi rensheng": {
+"url": "",
+"fuente": "",
+"t": "2026-12-07",
+"titulo": "Pegasus (飞驰人生, Fēichí Rénshēng)",
+"tmdb": true,
+"v": 3
+},
+"story about fire ran bi wa": {
+"url": "",
+"fuente": "",
+"t": "2026-12-07",
+"titulo": "A Story About Fire (燃比娃, Rán Bǐ Wá)",
+"tmdb": true,
+"v": 3
+},
+"primavera en un pueblo pequeno xiaocheng zhi chun": {
+"url": "",
+"fuente": "",
+"t": "2026-12-07",
+"titulo": "Primavera en un pueblo pequeño (小城之春, Xiǎochéng zhī Chūn)",
 "tmdb": true,
 "v": 3
 }

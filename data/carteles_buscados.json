@@ -3762,6 +3762,34 @@
 "we are aliens|kohei kadowaki": {
 "url": "https://image.tmdb.org/t/p/w780/kAdUvzdNEgacFJ8O35uA64wl2Q1.jpg",
 "t": "2026-12-07"
+},
+"cartografias de lo invisible musica de angelica castello|": {
+"url": "",
+"t": "2026-12-09"
+},
+"dia que ella volvio|hong sangsoo": {
+"url": "https://image.tmdb.org/t/p/w780/5QMVkPJeLRyFjF7mduiYvGPjIcD.jpg",
+"t": "2026-12-09"
+},
+"kotodama el camino del espejo|carla canellas y eugenio tardon": {
+"url": "https://image.tmdb.org/t/p/w780/46JlZfqiFSYR8wkgIVI6DMcfQ3F.jpg",
+"t": "2026-12-09"
+},
+"presentacion de from where do you start when drawing a flower|": {
+"url": "",
+"t": "2026-12-09"
+},
+"todos mienten|matias pineiro": {
+"url": "https://image.tmdb.org/t/p/w780/bSfGy3n60tUo3Nw1C22h1o48XK6.jpg",
+"t": "2026-12-09"
+},
+"cartas de estado|": {
+"url": "https://image.tmdb.org/t/p/w780/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
+"t": "2026-12-09"
+},
+"en nombre de otro|": {
+"url": "https://image.tmdb.org/t/p/w780/90DQ2n1DbTsJSYowJAVynB0Kmtd.jpg",
+"t": "2026-12-09"
 }
 },
 "sonidos opticos": {
@@ -4697,6 +4725,22 @@
 "fuente": "",
 "t": "2026-12-07",
 "titulo": "Primavera en un pueblo pequeño (小城之春, Xiǎochéng zhī Chūn)",
+"tmdb": true,
+"v": 3
+},
+"cartografias de lo invisible musica de angelica castello": {
+"url": "",
+"fuente": "",
+"t": "2026-12-09",
+"titulo": "Cartografías de lo invisible: Música de Angélica Castelló",
+"tmdb": true,
+"v": 3
+},
+"presentacion de from where do you start when drawing a flower": {
+"url": "",
+"fuente": "",
+"t": "2026-12-09",
+"titulo": "Presentación de From Where Do You Start When Drawing a Flower?",
 "tmdb": true,
 "v": 3
 }

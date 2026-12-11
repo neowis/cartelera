@@ -2677,7 +2677,7 @@
 },
 "pinito del oro a ras de cielo|": {
 "url": "",
-"t": "2026-12-02"
+"t": "2026-12-10"
 },
 "biografia de jorge luis borges|mariano llinas": {
 "url": "https://image.tmdb.org/t/p/w780/mfdOs8iwLQ7T9x1drtfrb1LzyDG.jpg",
@@ -3069,7 +3069,7 @@
 },
 "coloquio posterior con sus directores jose antonio barquilla diaz y alexander butler|": {
 "url": "",
-"t": "2026-12-02"
+"t": "2026-12-10"
 },
 "todo lo que fuimos|cherien dabis": {
 "url": "https://image.tmdb.org/t/p/w780/y6p2Vk7r27xA0PjQN066ferbjxs.jpg",
@@ -3093,7 +3093,7 @@
 },
 "9a gala de premios pioneros madrilenos del pop 2026|": {
 "url": "",
-"t": "2026-12-02"
+"t": "2026-12-10"
 },
 "gummy|javi prada": {
 "url": "https://image.tmdb.org/t/p/w780/5yRJsnuq0M2kBzOz1GvSEe5sRF7.jpg",
@@ -3790,6 +3790,14 @@
 "en nombre de otro|": {
 "url": "https://image.tmdb.org/t/p/w780/90DQ2n1DbTsJSYowJAVynB0Kmtd.jpg",
 "t": "2026-12-09"
+},
+"ensayos para una revolucion|": {
+"url": "https://image.tmdb.org/t/p/w780/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg",
+"t": "2026-12-10"
+},
+"love guru|nadeem baig": {
+"url": "https://image.tmdb.org/t/p/w780/k0DzninBIULWq7z8wPrUvvWUE0e.jpg",
+"t": "2026-12-10"
 }
 },
 "sonidos opticos": {
@@ -4091,7 +4099,7 @@
 "pinito del oro a ras de cielo": {
 "url": "",
 "fuente": "",
-"t": "2026-12-02",
+"t": "2026-12-10",
 "titulo": "Pinito del Oro. A ras de cielo",
 "tmdb": true,
 "v": 3
@@ -4323,7 +4331,7 @@
 "coloquio posterior con sus directores jose antonio barquilla diaz y alexander butler": {
 "url": "",
 "fuente": "",
-"t": "2026-12-02",
+"t": "2026-12-10",
 "titulo": "Coloquio posterior con sus directores José Antonio Barquilla Díaz y Alexander Butler",
 "tmdb": true,
 "v": 3
@@ -4347,7 +4355,7 @@
 "9a gala de premios pioneros madrilenos del pop 2026": {
 "url": "",
 "fuente": "",
-"t": "2026-12-02",
+"t": "2026-12-10",
 "titulo": "9ª Gala de Premios Pioneros Madrileños del Pop 2026",
 "tmdb": true,
 "v": 3

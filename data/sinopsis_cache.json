@@ -2076,7 +2076,7 @@
 },
 "https://www.golem.es/golem/pelicula/Wild-Horse-Nine-(V.O.S.E.)": {
 "t": "",
-"d": "2026-11-11"
+"d": "2026-12-12"
 },
 "tmdb|wild horse nine|": {
 "t": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
@@ -4436,6 +4436,76 @@
 "t": "",
 "d": "2026-12-10",
 "anio": "2026",
+"v": 3
+},
+"https://www.academiadecine.com/actividades/nominada-a-mejor-pelicula-de-animacion-i/": {
+"t": "Noticias. Estrenos. Festivales. Ciclos. Rodajes. Biblioteca. Coworking. Somos la Academia de las Artes y las Ciencias Cinematográficas.",
+"d": "2026-12-12"
+},
+"https://www.academiadecine.com/actividades/nominada-a-mejor-pelicula-de-animacion-ii/": {
+"t": "Noticias. Estrenos. Festivales. Ciclos. Rodajes. Biblioteca. Coworking. Somos la Academia de las Artes y las Ciencias Cinematográficas.",
+"d": "2026-12-12"
+},
+"https://www.academiadecine.com/actividades/nominada-a-mejor-pelicula-de-animacion-iii/": {
+"t": "Noticias. Estrenos. Festivales. Ciclos. Rodajes. Biblioteca. Coworking. Somos la Academia de las Artes y las Ciencias Cinematográficas.",
+"d": "2026-12-12"
+},
+"https://www.academiadecine.com/actividades/nominada-a-mejor-pelicula-documental-2-2/": {
+"t": "Noticias. Estrenos. Festivales. Ciclos. Rodajes. Biblioteca. Coworking. Somos la Academia de las Artes y las Ciencias Cinematográficas.",
+"d": "2026-12-12"
+},
+"https://www.academiadecine.com/actividades/nominada-a-mejor-pelicula-documental-2/": {
+"t": "Noticias. Estrenos. Festivales. Ciclos. Rodajes. Biblioteca. Coworking. Somos la Academia de las Artes y las Ciencias Cinematográficas.",
+"d": "2026-12-12"
+},
+"https://www.academiadecine.com/actividades/nominada-a-mejor-pelicula-documental-6/": {
+"t": "Noticias. Estrenos. Festivales. Ciclos. Rodajes. Biblioteca. Coworking. Somos la Academia de las Artes y las Ciencias Cinematográficas.",
+"d": "2026-12-12"
+},
+"https://www.academiadecine.com/actividades/nominada-a-mejor-pelicula-documental/": {
+"t": "Noticias. Estrenos. Festivales. Ciclos. Rodajes. Biblioteca. Coworking. Somos la Academia de las Artes y las Ciencias Cinematográficas.",
+"d": "2026-12-12"
+},
+"tmdb|nominada a mejor pelicula de animacion i|": {
+"t": "",
+"d": "2026-12-12",
+"anio": "",
+"v": 3
+},
+"tmdb|nominada a mejor pelicula documental i|": {
+"t": "",
+"d": "2026-12-12",
+"anio": "",
+"v": 3
+},
+"tmdb|en barcelona nominada a mejor pelicula documental i|": {
+"t": "",
+"d": "2026-12-12",
+"anio": "",
+"v": 3
+},
+"tmdb|nominada a mejor pelicula de animacion ii|": {
+"t": "",
+"d": "2026-12-12",
+"anio": "",
+"v": 3
+},
+"tmdb|nominada a mejor pelicula documental ii|": {
+"t": "",
+"d": "2026-12-12",
+"anio": "",
+"v": 3
+},
+"tmdb|en barcelona nominada a mejor pelicula documental ii|": {
+"t": "",
+"d": "2026-12-12",
+"anio": "",
+"v": 3
+},
+"tmdb|nominada a mejor pelicula de animacion iii|": {
+"t": "",
+"d": "2026-12-12",
+"anio": "",
 "v": 3
 }
 }

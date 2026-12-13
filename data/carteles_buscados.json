@@ -2,7 +2,7 @@
 "cine chino del nuevo milenio": {
 "url": "",
 "fuente": "",
-"t": "2026-12-05",
+"t": "2026-12-13",
 "titulo": "Cine chino del nuevo milenio",
 "tmdb": true,
 "v": 3
@@ -33,7 +33,7 @@
 "mejores peliculas de la historia del cine": {
 "url": "",
 "fuente": "",
-"t": "2026-12-05",
+"t": "2026-12-13",
 "titulo": "Las mejores películas de la historia del cine",
 "tmdb": true,
 "v": 3
@@ -41,7 +41,7 @@
 "soledad no deseada": {
 "url": "",
 "fuente": "",
-"t": "2026-12-05",
+"t": "2026-12-13",
 "titulo": "Soledad No Deseada",
 "tmdb": true,
 "v": 3
@@ -63,7 +63,7 @@
 "prevencion del duelo complicado": {
 "url": "",
 "fuente": "",
-"t": "2026-12-05",
+"t": "2026-12-13",
 "titulo": "Prevención del duelo complicado",
 "tmdb": true,
 "v": 3
@@ -87,7 +87,7 @@
 "andrzej zulawski el amor sin limites": {
 "url": "",
 "fuente": "",
-"t": "2026-12-05",
+"t": "2026-12-13",
 "titulo": "Andrzej Zulawski, El amor sin límites",
 "tmdb": true,
 "v": 3
@@ -1961,7 +1961,7 @@
 },
 "andrzej zulawski el amor sin limites|": {
 "url": "",
-"t": "2026-12-05"
+"t": "2026-12-13"
 },
 "shrek 2|": {
 "url": "https://image.tmdb.org/t/p/w780/knRt4E8KyfwEv0SVu9LsLvD28IQ.jpg",
@@ -1977,19 +1977,19 @@
 },
 "cine chino del nuevo milenio|": {
 "url": "",
-"t": "2026-12-05"
+"t": "2026-12-13"
 },
 "prevencion del duelo complicado|": {
 "url": "",
-"t": "2026-12-05"
+"t": "2026-12-13"
 },
 "mejores peliculas de la historia del cine|": {
 "url": "",
-"t": "2026-12-05"
+"t": "2026-12-13"
 },
 "soledad no deseada|": {
 "url": "",
-"t": "2026-12-05"
+"t": "2026-12-13"
 },
 "memoria es nuestra|": {
 "url": "https://image.tmdb.org/t/p/w780/9DU1kj47uZBtEWDUV3qffpr4x17.jpg",
@@ -2925,7 +2925,7 @@
 },
 "mailin the spiral|": {
 "url": "",
-"t": "2026-12-05"
+"t": "2026-12-13"
 },
 "being heumann|": {
 "url": "https://image.tmdb.org/t/p/w780/2NcNYzSD436UlV7Ar8D2Fr5790.jpg",
@@ -3701,7 +3701,7 @@
 },
 "divinas palabras|": {
 "url": "",
-"t": "2026-12-05"
+"t": "2026-12-13"
 },
 "truchas|": {
 "url": "https://image.tmdb.org/t/p/w780/7hzEG7NJnKYAurCl9jQMZEpIXiO.jpg",
@@ -3709,7 +3709,7 @@
 },
 "noche mas larga|": {
 "url": "",
-"t": "2026-12-05"
+"t": "2026-12-13"
 },
 "invasio dels barbars|vicent monsonis": {
 "url": "https://image.tmdb.org/t/p/w780/a3mzC5xB7ipXx3jEgrGPFHs3Ynv.jpg",
@@ -3842,6 +3842,10 @@
 "love actually|richard curtis": {
 "url": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
 "t": "2026-12-12"
+},
+"capitulo xxxvii botanica musical sonidos que florecen|": {
+"url": "",
+"t": "2026-12-13"
 }
 },
 "sonidos opticos": {
@@ -4719,7 +4723,7 @@
 "divinas palabras": {
 "url": "",
 "fuente": "",
-"t": "2026-12-05",
+"t": "2026-12-13",
 "titulo": "Divinas palabras",
 "tmdb": true,
 "v": 3
@@ -4857,6 +4861,14 @@
 "fuente": "",
 "t": "2026-12-12",
 "titulo": "Valle de la Fuenfría",
+"tmdb": true,
+"v": 3
+},
+"capitulo xxxvii botanica musical sonidos que florecen": {
+"url": "",
+"fuente": "",
+"t": "2026-12-13",
+"titulo": "Capítulo XXXVII: Botánica musical (sonidos que florecen)",
 "tmdb": true,
 "v": 3
 }

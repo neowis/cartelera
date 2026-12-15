@@ -3377,7 +3377,7 @@
 },
 "que es el cine 3 capitulos|2026|alejandro g calvo veronica melguizo": {
 "url": "",
-"t": "2026-12-06"
+"t": "2026-12-15"
 },
 "santa claus conquista a los marcianos|1964|santa claus conquers the martians nicholas webster": {
 "url": "https://image.tmdb.org/t/p/w780/5duJbXoGzGkYJ3cAQ58VGHygNCP.jpg",
@@ -3733,31 +3733,31 @@
 },
 "ashima ashima|liu qiong": {
 "url": "",
-"t": "2026-12-07"
+"t": "2026-12-15"
 },
 "chinatown cha cha nuren shijie|luka yuanyuan yang": {
 "url": "",
-"t": "2026-12-07"
+"t": "2026-12-15"
 },
 "long shot lao qiang|gao peng": {
 "url": "",
-"t": "2026-12-07"
+"t": "2026-12-15"
 },
 "carefree days xiaoyao you|liang ming": {
 "url": "",
-"t": "2026-12-07"
+"t": "2026-12-15"
 },
 "pegasus feichi rensheng|han han": {
 "url": "",
-"t": "2026-12-07"
+"t": "2026-12-15"
 },
 "story about fire ran bi wa|li wenyu": {
 "url": "",
-"t": "2026-12-07"
+"t": "2026-12-15"
 },
 "primavera en un pueblo pequeno xiaocheng zhi chun|fei mu": {
 "url": "",
-"t": "2026-12-07"
+"t": "2026-12-15"
 },
 "we are aliens|kohei kadowaki": {
 "url": "https://image.tmdb.org/t/p/w780/kAdUvzdNEgacFJ8O35uA64wl2Q1.jpg",
@@ -3846,6 +3846,14 @@
 "capitulo xxxvii botanica musical sonidos que florecen|": {
 "url": "",
 "t": "2026-12-13"
+},
+"inside llewin lewis|": {
+"url": "",
+"t": "2026-12-15"
+},
+"que se quedan|alexander payne": {
+"url": "https://image.tmdb.org/t/p/w780/aZj21Kcmazecm6VDBn4bYU4evi3.jpg",
+"t": "2026-12-15"
 }
 },
 "sonidos opticos": {
@@ -4515,7 +4523,7 @@
 "que es el cine 3 capitulos|2026": {
 "url": "",
 "fuente": "",
-"t": "2026-12-06",
+"t": "2026-12-15",
 "titulo": "¿Qué es el cine? (3 capítulos)",
 "tmdb": true,
 "v": 3
@@ -4731,7 +4739,7 @@
 "ashima ashima": {
 "url": "",
 "fuente": "",
-"t": "2026-12-07",
+"t": "2026-12-15",
 "titulo": "Ashima (阿诗玛, Āshīmǎ)",
 "tmdb": true,
 "v": 3
@@ -4739,7 +4747,7 @@
 "chinatown cha cha nuren shijie": {
 "url": "",
 "fuente": "",
-"t": "2026-12-07",
+"t": "2026-12-15",
 "titulo": "Chinatown Cha-Cha (女人世界, Nǚrén Shìjiè)",
 "tmdb": true,
 "v": 3
@@ -4747,7 +4755,7 @@
 "long shot lao qiang": {
 "url": "",
 "fuente": "",
-"t": "2026-12-07",
+"t": "2026-12-15",
 "titulo": "A Long Shot (老枪, Lǎo Qiāng)",
 "tmdb": true,
 "v": 3
@@ -4755,7 +4763,7 @@
 "carefree days xiaoyao you": {
 "url": "",
 "fuente": "",
-"t": "2026-12-07",
+"t": "2026-12-15",
 "titulo": "Carefree Days (逍遥游, Xiāoyáo Yóu)",
 "tmdb": true,
 "v": 3
@@ -4763,7 +4771,7 @@
 "pegasus feichi rensheng": {
 "url": "",
 "fuente": "",
-"t": "2026-12-07",
+"t": "2026-12-15",
 "titulo": "Pegasus (飞驰人生, Fēichí Rénshēng)",
 "tmdb": true,
 "v": 3
@@ -4771,7 +4779,7 @@
 "story about fire ran bi wa": {
 "url": "",
 "fuente": "",
-"t": "2026-12-07",
+"t": "2026-12-15",
 "titulo": "A Story About Fire (燃比娃, Rán Bǐ Wá)",
 "tmdb": true,
 "v": 3
@@ -4779,7 +4787,7 @@
 "primavera en un pueblo pequeno xiaocheng zhi chun": {
 "url": "",
 "fuente": "",
-"t": "2026-12-07",
+"t": "2026-12-15",
 "titulo": "Primavera en un pueblo pequeño (小城之春, Xiǎochéng zhī Chūn)",
 "tmdb": true,
 "v": 3
@@ -4869,6 +4877,14 @@
 "fuente": "",
 "t": "2026-12-13",
 "titulo": "Capítulo XXXVII: Botánica musical (sonidos que florecen)",
+"tmdb": true,
+"v": 3
+},
+"inside llewin lewis": {
+"url": "",
+"fuente": "",
+"t": "2026-12-15",
+"titulo": "Inside Llewin Lewis",
 "tmdb": true,
 "v": 3
 }

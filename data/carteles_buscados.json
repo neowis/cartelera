@@ -3854,6 +3854,102 @@
 "que se quedan|alexander payne": {
 "url": "https://image.tmdb.org/t/p/w780/aZj21Kcmazecm6VDBn4bYU4evi3.jpg",
 "t": "2026-12-15"
+},
+"ultimo tiburon|": {
+"url": "https://image.tmdb.org/t/p/w780/dENhHm5kNlNRNXVpIF94s2hvevp.jpg",
+"t": "2026-12-16"
+},
+"cuba y la noche|": {
+"url": "https://image.tmdb.org/t/p/w780/9GkJwgFsJkpuWsE5TgAjp8eG7wE.jpg",
+"t": "2026-12-16"
+},
+"tiburon|": {
+"url": "https://image.tmdb.org/t/p/w780/aCqHb3eFQV8raX30OfGurqPlpjh.jpg",
+"t": "2026-12-16"
+},
+"mako el tiburon de la muerte|": {
+"url": "https://image.tmdb.org/t/p/w780/wXSKMReInVx7xIJUcTxKFmOx0fP.jpg",
+"t": "2026-12-16"
+},
+"ninos lobo|": {
+"url": "https://image.tmdb.org/t/p/w780/ixTNHHU8Wx0F8V4NzGJaiRcl18F.jpg",
+"t": "2026-12-16"
+},
+"tintorera|": {
+"url": "https://image.tmdb.org/t/p/w780/ws5CNfyrdgjbIY4iq1nHdGzH68s.jpg",
+"t": "2026-12-16"
+},
+"infierno azul|": {
+"url": "https://image.tmdb.org/t/p/w780/oL4IGFb1A8EQyOXZkxlRIVaRQhu.jpg",
+"t": "2026-12-16"
+},
+"adios al lenguaje|": {
+"url": "https://image.tmdb.org/t/p/w780/thSouL5vRuIJSQHMDERcqdwlrY8.jpg",
+"t": "2026-12-16"
+},
+"ebullicion|": {
+"url": "",
+"t": "2026-12-16"
+},
+"plaza nueva a las diez|": {
+"url": "https://image.tmdb.org/t/p/w780/7vxzmt0J6rGg7q5cePRVYTPhUdO.jpg",
+"t": "2026-12-16"
+},
+"diarios de ozu|": {
+"url": "",
+"t": "2026-12-16"
+},
+"principios de verano|": {
+"url": "",
+"t": "2026-12-16"
+},
+"dune parte tres|": {
+"url": "https://image.tmdb.org/t/p/w780/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+"t": "2026-12-16"
+},
+"nominada a mejor pelicula de animacion evolution|": {
+"url": "",
+"t": "2026-12-16"
+},
+"nominada a mejor pelicula documental anguita el hombre de los tres siglos|": {
+"url": "",
+"t": "2026-12-16"
+},
+"en barcelona nominada a mejor pelicula documental anguita el hombre de los tres siglos|": {
+"url": "",
+"t": "2026-12-16"
+},
+"nominada a mejor pelicula de animacion jasmine y jambo|": {
+"url": "",
+"t": "2026-12-16"
+},
+"nominada a mejor pelicula documental carlos saura ese nino de la fotografia|": {
+"url": "",
+"t": "2026-12-16"
+},
+"en barcelona nominada a mejor pelicula documental carlos saura ese nino de la fotografia|": {
+"url": "",
+"t": "2026-12-16"
+},
+"nominada a mejor pelicula de animacion la violinista|": {
+"url": "",
+"t": "2026-12-16"
+},
+"nominada a mejor pelicula documental historias del buena valle|": {
+"url": "",
+"t": "2026-12-16"
+},
+"origen de los guardianes|": {
+"url": "https://image.tmdb.org/t/p/w780/deTVL9lgx1yegoN4JXSdRcrVr6m.jpg",
+"t": "2026-12-16"
+},
+"ink|danny boyle": {
+"url": "https://image.tmdb.org/t/p/w780/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
+"t": "2026-12-16"
+},
+"talento para matar|anton corbijn": {
+"url": "https://image.tmdb.org/t/p/w780/gqDV7JMDGjcdcrhMWh1N2sPK1Fj.jpg",
+"t": "2026-12-16"
 }
 },
 "sonidos opticos": {
@@ -4885,6 +4981,70 @@
 "fuente": "",
 "t": "2026-12-15",
 "titulo": "Inside Llewin Lewis",
+"tmdb": true,
+"v": 3
+},
+"nominada a mejor pelicula de animacion evolution": {
+"url": "",
+"fuente": "",
+"t": "2026-12-16",
+"titulo": "Nominada a Mejor Película de Animación: EVOLUTION",
+"tmdb": true,
+"v": 3
+},
+"nominada a mejor pelicula documental anguita el hombre de los tres siglos": {
+"url": "",
+"fuente": "",
+"t": "2026-12-16",
+"titulo": "Nominada a Mejor Película Documental: ANGUITA. EL HOMBRE DE LOS TRES SIGLOS",
+"tmdb": true,
+"v": 3
+},
+"en barcelona nominada a mejor pelicula documental anguita el hombre de los tres siglos": {
+"url": "",
+"fuente": "",
+"t": "2026-12-16",
+"titulo": "EN BARCELONA. Nominada a Mejor Película Documental: ANGUITA. EL HOMBRE DE LOS TRES SIGLOS",
+"tmdb": true,
+"v": 3
+},
+"nominada a mejor pelicula de animacion jasmine y jambo": {
+"url": "",
+"fuente": "",
+"t": "2026-12-16",
+"titulo": "Nominada a Mejor Película de Animación: JASMINE Y JAMBO",
+"tmdb": true,
+"v": 3
+},
+"nominada a mejor pelicula documental carlos saura ese nino de la fotografia": {
+"url": "",
+"fuente": "",
+"t": "2026-12-16",
+"titulo": "Nominada a Mejor Película Documental: CARLOS SAURA. ESE NIÑO DE LA FOTOGRAFÍA",
+"tmdb": true,
+"v": 3
+},
+"en barcelona nominada a mejor pelicula documental carlos saura ese nino de la fotografia": {
+"url": "",
+"fuente": "",
+"t": "2026-12-16",
+"titulo": "EN BARCELONA. Nominada a Mejor Película Documental: CARLOS SAURA. ESE NIÑO DE LA FOTOGRAFÍA",
+"tmdb": true,
+"v": 3
+},
+"nominada a mejor pelicula de animacion la violinista": {
+"url": "",
+"fuente": "",
+"t": "2026-12-16",
+"titulo": "Nominada a Mejor Película de Animación: LA VIOLINISTA",
+"tmdb": true,
+"v": 3
+},
+"nominada a mejor pelicula documental historias del buena valle": {
+"url": "",
+"fuente": "",
+"t": "2026-12-16",
+"titulo": "Nominada a Mejor Película Documental: HISTORIAS DEL BUENA VALLE",
 "tmdb": true,
 "v": 3
 }

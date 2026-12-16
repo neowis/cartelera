@@ -3449,7 +3449,7 @@
 },
 "positivo 25 con coloquio cine y derechos humanos 2026|": {
 "url": "",
-"t": "2026-12-06"
+"t": "2026-12-16"
 },
 "disonancia espejismos coloquio cine y derechos humanos 2026|": {
 "url": "",
@@ -3949,6 +3949,34 @@
 },
 "talento para matar|anton corbijn": {
 "url": "https://image.tmdb.org/t/p/w780/gqDV7JMDGjcdcrhMWh1N2sPK1Fj.jpg",
+"t": "2026-12-16"
+},
+"sucedera esta noche|nanni moretti": {
+"url": "https://image.tmdb.org/t/p/w780/q8AORcggSGKfxFxpIUEwetikbpz.jpg",
+"t": "2026-12-16"
+},
+"puedes verlo todo|nathan fiedler y elizabeth holmes": {
+"url": "https://image.tmdb.org/t/p/w780/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
+"t": "2026-12-16"
+},
+"oca|karla badillo": {
+"url": "https://image.tmdb.org/t/p/w780/aJvxTjLGJXfs9Kv0Nfa5AdOlLUS.jpg",
+"t": "2026-12-16"
+},
+"encuentro nominadas a mejor pelicula de animacion|": {
+"url": "",
+"t": "2026-12-16"
+},
+"encuentro nominadas a mejor pelicula documental|": {
+"url": "",
+"t": "2026-12-16"
+},
+"chicho o mientras el cuerpo aguante una comedia didactica version remasterizada|": {
+"url": "",
+"t": "2026-12-16"
+},
+"cartas de estado|ilker catak": {
+"url": "https://image.tmdb.org/t/p/w780/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
 "t": "2026-12-16"
 }
 },
@@ -4659,7 +4687,7 @@
 "positivo 25 con coloquio cine y derechos humanos 2026": {
 "url": "",
 "fuente": "",
-"t": "2026-12-06",
+"t": "2026-12-16",
 "titulo": "Positivo +25 con Coloquio – Cine y Derechos Humanos 2026",
 "tmdb": true,
 "v": 3
@@ -5045,6 +5073,22 @@
 "fuente": "",
 "t": "2026-12-16",
 "titulo": "Nominada a Mejor Película Documental: HISTORIAS DEL BUENA VALLE",
+"tmdb": true,
+"v": 3
+},
+"encuentro nominadas a mejor pelicula de animacion": {
+"url": "",
+"fuente": "",
+"t": "2026-12-16",
+"titulo": "Encuentro: Nominadas a Mejor Película de Animación",
+"tmdb": true,
+"v": 3
+},
+"encuentro nominadas a mejor pelicula documental": {
+"url": "",
+"fuente": "",
+"t": "2026-12-16",
+"titulo": "Encuentro: Nominadas a Mejor Película Documental",
 "tmdb": true,
 "v": 3
 }

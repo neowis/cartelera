@@ -1095,8 +1095,8 @@
 },
 "tmdb|oca|": {
 "t": "",
-"d": "2026-11-03",
-"anio": "",
+"d": "2026-12-16",
+"anio": "2026",
 "v": 3
 },
 "tmdb|un hombre en un puente|": {
@@ -4728,6 +4728,68 @@
 "t": "Una aventura épica y mágica que cuenta la historia de Santa Claus, el Conejo de Pascua, el Hada de los Dientes y Jack Escarcha; personajes legendarios con desconocidas habilidades extraordinarias. Cuando un espíritu maligno, conocido como Sombra, decide inundar de miedo los corazones de los niños, los Guardianes inmortales unen sus fuerzas para proteger los deseos, las creencias y la imaginación de los niños.",
 "d": "2026-12-16",
 "anio": "2012",
+"v": 3
+},
+"https://salaberlanga.com/actividad/bailar-la-muerte/": {
+"t": "Bailar la muerte: Las huellas del flamenco, salvaje y libre, atravesado por la Guerra Civil, el exilio y la dictadura. Construida a través...",
+"d": "2026-12-16"
+},
+"https://salaberlanga.com/actividad/chicho-o-mientras-el-cuerpo-aguante-una-comedia-didactica-version-remasterizada/": {
+"t": "Chicho o Mientras el cuerpo aguante (una comedia didáctica) / Versión remasterizada",
+"d": "2026-12-16"
+},
+"https://salaberlanga.com/actividad/hermanas/": {
+"t": "Hermanas: Chelo es una mujer que quiere divorciarse de su marido Javier y construir una vida lejos de una relación que ya está acabada.",
+"d": "2026-12-16"
+},
+"https://salaberlanga.com/actividad/la-bola-negra/": {
+"t": "La bola negra: Las vidas interconectadas de tres hombres en tres épocas distintas. Tres existencias íntimamente ligadas por la sexualidad...",
+"d": "2026-12-16"
+},
+"https://salaberlanga.com/actividad/salen-las-lobas-2/": {
+"t": "Salen las lobas: Luna, una adolescente de quince años, es enviada a un centro de internamiento juvenil tras ser acusada por su padre de...",
+"d": "2026-12-16"
+},
+"https://www.academiadecine.com/actividades/encuentro-nominadas-a-mejor-pelicula-de-animacion/": {
+"t": "Noticias. Estrenos. Festivales. Ciclos. Rodajes. Biblioteca. Coworking. Somos la Academia de las Artes y las Ciencias Cinematográficas.",
+"d": "2026-12-16"
+},
+"https://www.academiadecine.com/actividades/encuentro-nominadas-a-mejor-pelicula-documental/": {
+"t": "Noticias. Estrenos. Festivales. Ciclos. Rodajes. Biblioteca. Coworking. Somos la Academia de las Artes y las Ciencias Cinematográficas.",
+"d": "2026-12-16"
+},
+"https://www.circulobellasartes.com/ciclos-cine/peliculas/oca/": {
+"t": "",
+"d": "2026-12-16"
+},
+"https://www.circulobellasartes.com/ciclos-cine/peliculas/puedes-verlo-todo/": {
+"t": "",
+"d": "2026-12-16"
+},
+"https://www.circulobellasartes.com/ciclos-cine/peliculas/sucedera-esta-noche/": {
+"t": "",
+"d": "2026-12-16"
+},
+"https://www.ecartelera.com/peliculas/cartas-de-estado/": {
+"t": "Toda la información sobre 'Cartas de Estado' (2026): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Cartas de Estado'",
+"d": "2026-12-16"
+},
+"tmdb|sucedera esta noche|": {
+"t": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
+"d": "2026-12-16",
+"anio": "2026",
+"v": 3
+},
+"tmdb|encuentro nominadas a mejor pelicula de animacion|": {
+"t": "",
+"d": "2026-12-16",
+"anio": "",
+"v": 3
+},
+"tmdb|encuentro nominadas a mejor pelicula documental|": {
+"t": "",
+"d": "2026-12-16",
+"anio": "",
 "v": 3
 }
 }

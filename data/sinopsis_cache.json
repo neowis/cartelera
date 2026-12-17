@@ -2258,7 +2258,7 @@
 },
 "https://www.cinetecamadrid.com/programacion/pinito-del-oro-ras-de-cielo": {
 "t": "",
-"d": "2026-11-16"
+"d": "2026-12-17"
 },
 "https://www.circulobellasartes.com/ciclos-cine/peliculas/16o-festival-margenes-biografia-de-jorge-luis-borges/": {
 "t": "",
@@ -2282,7 +2282,7 @@
 },
 "tmdb|pinito del oro a ras de cielo|": {
 "t": "",
-"d": "2026-11-16",
+"d": "2026-12-17",
 "anio": "",
 "v": 3
 },
@@ -2318,7 +2318,7 @@
 },
 "https://www.golem.es/golem/pelicula/Rose-(V.O.S.E.)": {
 "t": "",
-"d": "2026-11-16"
+"d": "2026-12-17"
 },
 "https://www.academiadecine.com/actividades/los-oficios-del-cine-en-familia-entrar-a-escena/": {
 "t": "Noticias. Estrenos. Festivales. Ciclos. Rodajes. Biblioteca. Coworking. Somos la Academia de las Artes y las Ciencias Cinematográficas.",
@@ -4790,6 +4790,20 @@
 "t": "",
 "d": "2026-12-16",
 "anio": "",
+"v": 3
+},
+"https://www.cinetecamadrid.com/programacion/la-chica-que-saltaba-traves-del-tiempo": {
+"t": "",
+"d": "2026-12-17"
+},
+"https://www.ecartelera.com/peliculas/granja-de-animales/": {
+"t": "Toda la información sobre 'Desmadre en la granja' (2025): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Desmadre en la granja'",
+"d": "2026-12-17"
+},
+"tmdb|chica que saltaba a traves del tiempo|": {
+"t": "Una adolescente sufre un accidente y descubre que desde entonces puede saltar hacia atrás y hacia delante en el tiempo, poder que utilizará para encauzar su caótica vida estudiantil y amorosa en el instituto.",
+"d": "2026-12-17",
+"anio": "2006",
 "v": 3
 }
 }

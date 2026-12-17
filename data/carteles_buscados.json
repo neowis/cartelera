@@ -2657,7 +2657,7 @@
 },
 "milagro|": {
 "url": "",
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "queercinemad seis meses en el edificio rosa con azul|": {
 "url": "",
@@ -3765,7 +3765,7 @@
 },
 "cartografias de lo invisible musica de angelica castello|": {
 "url": "",
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "dia que ella volvio|hong sangsoo": {
 "url": "https://image.tmdb.org/t/p/w780/5QMVkPJeLRyFjF7mduiYvGPjIcD.jpg",
@@ -3777,7 +3777,7 @@
 },
 "presentacion de from where do you start when drawing a flower|": {
 "url": "",
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "todos mienten|matias pineiro": {
 "url": "https://image.tmdb.org/t/p/w780/bSfGy3n60tUo3Nw1C22h1o48XK6.jpg",
@@ -3978,6 +3978,14 @@
 "cartas de estado|ilker catak": {
 "url": "https://image.tmdb.org/t/p/w780/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
 "t": "2026-12-16"
+},
+"chica que saltaba a traves del tiempo|": {
+"url": "https://image.tmdb.org/t/p/w780/fTWFUDt9r6KOf3GYxh40NjEMklx.jpg",
+"t": "2026-12-17"
+},
+"desmadre en la granja|andy serkis": {
+"url": "",
+"t": "2026-12-17"
 }
 },
 "sonidos opticos": {
@@ -4919,7 +4927,7 @@
 "cartografias de lo invisible musica de angelica castello": {
 "url": "",
 "fuente": "",
-"t": "2026-12-09",
+"t": "2026-12-17",
 "titulo": "Cartografías de lo invisible: Música de Angélica Castelló",
 "tmdb": true,
 "v": 3
@@ -4927,7 +4935,7 @@
 "presentacion de from where do you start when drawing a flower": {
 "url": "",
 "fuente": "",
-"t": "2026-12-09",
+"t": "2026-12-17",
 "titulo": "Presentación de From Where Do You Start When Drawing a Flower?",
 "tmdb": true,
 "v": 3

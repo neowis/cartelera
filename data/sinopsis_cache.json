@@ -4805,5 +4805,19 @@
 "d": "2026-12-17",
 "anio": "2006",
 "v": 3
+},
+"https://www.cinetecamadrid.com/programacion/aquel-ultimo-tiburon": {
+"t": "",
+"d": "2026-12-17"
+},
+"https://www.ecartelera.com/peliculas/vengadores-doomsday/": {
+"t": "Toda la información sobre 'Vengadores: Doomsday' (2026): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Vengadores: Doomsday'",
+"d": "2026-12-17"
+},
+"tmdb|aquel ultimo tiburon|": {
+"t": "Narra la producción de la película italiana \"L´ultimo squalo\" y su estreno en España como \"Tiburón 3\", haciéndose pasar como una continuación oficial de la saga \"Jaws\". El lanzamiento de la película en España bajo ese título provocó una reclamación por plagio de la Universal, paralizando su estreno y prohibiendo su comercialización en Estados Unidos.",
+"d": "2026-12-17",
+"anio": "2025",
+"v": 3
 }
 }

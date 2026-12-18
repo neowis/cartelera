@@ -3998,6 +3998,22 @@
 "divinas palabras con coloquio|": {
 "url": "",
 "t": "2026-12-18"
+},
+"go funeral|": {
+"url": "",
+"t": "2026-12-18"
+},
+"querido diario caro diario|nanni moretti": {
+"url": "",
+"t": "2026-12-18"
+},
+"amy la chica detras del nombre|asif kapadia": {
+"url": "https://image.tmdb.org/t/p/w780/AjzrnMUZsEYfXwDjkzzxq6ODRxC.jpg",
+"t": "2026-12-18"
+},
+"dune 3|denis villeneuve": {
+"url": "",
+"t": "2026-12-18"
 }
 },
 "sonidos opticos": {
@@ -5109,6 +5125,14 @@
 "fuente": "",
 "t": "2026-12-16",
 "titulo": "Encuentro: Nominadas a Mejor Película Documental",
+"tmdb": true,
+"v": 3
+},
+"go funeral": {
+"url": "",
+"fuente": "",
+"t": "2026-12-18",
+"titulo": "Go! Funeral",
 "tmdb": true,
 "v": 3
 }

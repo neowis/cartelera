@@ -4819,5 +4819,27 @@
 "d": "2026-12-17",
 "anio": "2025",
 "v": 3
+},
+"https://www.ecartelera.com/peliculas/amy/": {
+"t": "Toda la información sobre 'Amy (La chica detrás del nombre)' (2015): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Amy (La chica detrás del nombre)'",
+"d": "2026-12-18"
+},
+"https://www.ecartelera.com/peliculas/dune-messiah/": {
+"t": "Toda la información sobre 'Dune 3' (2026): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Dune 3'",
+"d": "2026-12-18"
+},
+"https://www.ecartelera.com/peliculas/querido-diario-caro-diario/": {
+"t": "Toda la información sobre 'Querido diario (Caro diario)' (1994): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Querido diario (Caro diario)'",
+"d": "2026-12-18"
+},
+"https://www.golem.es/golem/pelicula/Go!-Funeral": {
+"t": "",
+"d": "2026-12-18"
+},
+"tmdb|go funeral|": {
+"t": "",
+"d": "2026-12-18",
+"anio": "",
+"v": 3
 }
 }

@@ -4014,6 +4014,18 @@
 "dune 3|denis villeneuve": {
 "url": "",
 "t": "2026-12-18"
+},
+"en barcelona nominada a mejor pelicula documental historias del buen valle|": {
+"url": "",
+"t": "2026-12-19"
+},
+"falling lessons|": {
+"url": "https://image.tmdb.org/t/p/w780/q99NyhsB4z6kkSKIu3e8rxZlPXS.jpg",
+"t": "2026-12-19"
+},
+"fjord|cristian mungiu": {
+"url": "https://image.tmdb.org/t/p/w780/9L7ND90Rl6RANG5l0Z5ZfsI3RET.jpg",
+"t": "2026-12-19"
 }
 },
 "sonidos opticos": {
@@ -5133,6 +5145,14 @@
 "fuente": "",
 "t": "2026-12-18",
 "titulo": "Go! Funeral",
+"tmdb": true,
+"v": 3
+},
+"en barcelona nominada a mejor pelicula documental historias del buen valle": {
+"url": "",
+"fuente": "",
+"t": "2026-12-19",
+"titulo": "EN BARCELONA. Nominada a Mejor Película Documental: HISTORIAS DEL BUEN VALLE",
 "tmdb": true,
 "v": 3
 }

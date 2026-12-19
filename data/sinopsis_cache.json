@@ -2626,7 +2626,7 @@
 },
 "https://www.cinetecamadrid.com/programacion/silvia-criatura": {
 "t": "",
-"d": "2026-11-18"
+"d": "2026-12-19"
 },
 "https://www.ecartelera.com/peliculas/el-director/": {
 "t": "Toda la información sobre 'El director' (2026): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'El director'",
@@ -2642,7 +2642,7 @@
 },
 "tmdb|silvia criatura|": {
 "t": "",
-"d": "2026-11-18",
+"d": "2026-12-19",
 "anio": "",
 "v": 3
 },
@@ -4839,6 +4839,24 @@
 "tmdb|go funeral|": {
 "t": "",
 "d": "2026-12-18",
+"anio": "",
+"v": 3
+},
+"https://salaberlanga.com/actividad/falling-lessons/": {
+"t": "Falling Lessons: Un montaje rítmico de casi 200 rostros, humanos y animales, que Halpern proyecta verticalmente, creando una cascada de...",
+"d": "2026-12-19"
+},
+"https://www.academiadecine.com/actividades/nominada-a-mejor-pelicula-documental-3-2/": {
+"t": "Noticias. Estrenos. Festivales. Ciclos. Rodajes. Biblioteca. Coworking. Somos la Academia de las Artes y las Ciencias Cinematográficas.",
+"d": "2026-12-19"
+},
+"https://www.ecartelera.com/peliculas/fjord/": {
+"t": "Toda la información sobre 'Fjord' (2026): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Fjord'",
+"d": "2026-12-19"
+},
+"tmdb|en barcelona nominada a mejor pelicula documental historias del buen valle|": {
+"t": "",
+"d": "2026-12-19",
 "anio": "",
 "v": 3
 }

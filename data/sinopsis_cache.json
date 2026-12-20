@@ -2870,11 +2870,11 @@
 },
 "https://www.cinetecamadrid.com/programacion/mailin-spiral": {
 "t": "",
-"d": "2026-11-19"
+"d": "2026-12-20"
 },
 "tmdb|mailin the spiral|": {
 "t": "",
-"d": "2026-11-19",
+"d": "2026-12-20",
 "anio": "",
 "v": 3
 },
@@ -2922,7 +2922,7 @@
 },
 "https://www.circulobellasartes.com/ciclos-cine/peliculas/fatherland/": {
 "t": "",
-"d": "2026-11-19"
+"d": "2026-12-20"
 },
 "https://www.circulobellasartes.com/ciclos-cine/peliculas/hermanas/": {
 "t": "",
@@ -4863,5 +4863,19 @@
 "https://www.ecartelera.com/peliculas/slow/": {
 "t": "Toda la información sobre 'Slow' (2023): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Slow'",
 "d": "2026-12-19"
+},
+"https://www.cinetecamadrid.com/programacion/he-nacido-pero": {
+"t": "",
+"d": "2026-12-20"
+},
+"https://www.ecartelera.com/peliculas/testigo-de-cargo/": {
+"t": "Toda la información sobre 'Testigo de cargo' (1957): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Testigo de cargo'",
+"d": "2026-12-20"
+},
+"tmdb|he nacido pero|": {
+"t": "La familia Yoshii se traslada a vivir a un suburbio de Tokio para que el padre esté más cerca de su trabajo. Los dos hijos deben adaptarse a la nueva escuela, pero se encuentran con la hostilidad de un grupo de chicos entre los que está Taro, el hijo del señor Iwasaki, jefe de su padre. Reacios a ir a la escuela, consiguen vencer en una pelea a la banda enemiga con la ayuda de un vendedor de licores. Al final se hacen amigos de Taro, y éste les enseña un vídeo en que su padre hace payasadas para complacer a su jefe, el padre de Taro. Los niños se enfadan con su padre y emprenden una original huelga infantil.",
+"d": "2026-12-20",
+"anio": "1932",
+"v": 3
 }
 }

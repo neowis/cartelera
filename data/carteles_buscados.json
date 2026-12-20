@@ -2701,7 +2701,7 @@
 },
 "lejos de los arboles|": {
 "url": "",
-"t": "2026-12-12"
+"t": "2026-12-20"
 },
 "oficios del cine en familia entrar a escena|": {
 "url": "",
@@ -3141,7 +3141,7 @@
 },
 "mision calabaza|": {
 "url": "",
-"t": "2026-12-12"
+"t": "2026-12-20"
 },
 "mary anning y la playa de los dinosaurios|": {
 "url": "https://image.tmdb.org/t/p/w780/sthH2T6A8cZl3Iquj1Xy7gOH9DL.jpg",
@@ -3541,7 +3541,7 @@
 },
 "cuento de invierno|": {
 "url": "",
-"t": "2026-12-12"
+"t": "2026-12-20"
 },
 "principiantes|": {
 "url": "https://image.tmdb.org/t/p/w780/g5rpbPyvv5h0DtSYy8lwicn3RVq.jpg",
@@ -3613,7 +3613,7 @@
 },
 "cine que se hace con lo que hay|": {
 "url": "",
-"t": "2026-12-12"
+"t": "2026-12-20"
 },
 "historias que nos unen|": {
 "url": "",
@@ -3829,7 +3829,7 @@
 },
 "valle de la fuenfria|": {
 "url": "",
-"t": "2026-12-12"
+"t": "2026-12-20"
 },
 "charlie el superperro|shea wageman": {
 "url": "https://image.tmdb.org/t/p/w780/4EQZV1gne05R8UT217BBu59WeJr.jpg",
@@ -4030,6 +4030,18 @@
 "slow|marija kavtaradze": {
 "url": "https://image.tmdb.org/t/p/w780/pvZbPpMRyKwN9NUzFwwvvmCrUEY.jpg",
 "t": "2026-12-19"
+},
+"he nacido pero|": {
+"url": "https://image.tmdb.org/t/p/w780/t6WGy3tCXX7CZPTMOX4acAxe86v.jpg",
+"t": "2026-12-20"
+},
+"perdiendo el norte|": {
+"url": "https://image.tmdb.org/t/p/w780/mhZWzcIvU5ind2q56qDDoDwKZv1.jpg",
+"t": "2026-12-20"
+},
+"testigo de cargo|billy wilder": {
+"url": "https://image.tmdb.org/t/p/w780/zvhSdC8NmanfKdmE2em57Eei5TG.jpg",
+"t": "2026-12-20"
 }
 },
 "sonidos opticos": {
@@ -4619,7 +4631,7 @@
 "mision calabaza": {
 "url": "",
 "fuente": "",
-"t": "2026-12-12",
+"t": "2026-12-20",
 "titulo": "Misión calabaza",
 "tmdb": true,
 "v": 3
@@ -4827,7 +4839,7 @@
 "cine que se hace con lo que hay": {
 "url": "",
 "fuente": "",
-"t": "2026-12-12",
+"t": "2026-12-20",
 "titulo": "Cine que se hace con lo que hay",
 "tmdb": true,
 "v": 3
@@ -5043,7 +5055,7 @@
 "valle de la fuenfria": {
 "url": "",
 "fuente": "",
-"t": "2026-12-12",
+"t": "2026-12-20",
 "titulo": "Valle de la Fuenfría",
 "tmdb": true,
 "v": 3

@@ -63,7 +63,7 @@
 "prevencion del duelo complicado": {
 "url": "",
 "fuente": "",
-"t": "2026-12-13",
+"t": "2026-12-21",
 "titulo": "Prevención del duelo complicado",
 "tmdb": true,
 "v": 3
@@ -87,7 +87,7 @@
 "andrzej zulawski el amor sin limites": {
 "url": "",
 "fuente": "",
-"t": "2026-12-13",
+"t": "2026-12-21",
 "titulo": "Andrzej Zulawski, El amor sin límites",
 "tmdb": true,
 "v": 3
@@ -1961,7 +1961,7 @@
 },
 "andrzej zulawski el amor sin limites|": {
 "url": "",
-"t": "2026-12-13"
+"t": "2026-12-21"
 },
 "shrek 2|": {
 "url": "https://image.tmdb.org/t/p/w780/knRt4E8KyfwEv0SVu9LsLvD28IQ.jpg",
@@ -1981,7 +1981,7 @@
 },
 "prevencion del duelo complicado|": {
 "url": "",
-"t": "2026-12-13"
+"t": "2026-12-21"
 },
 "mejores peliculas de la historia del cine|": {
 "url": "",
@@ -3845,7 +3845,7 @@
 },
 "capitulo xxxvii botanica musical sonidos que florecen|": {
 "url": "",
-"t": "2026-12-13"
+"t": "2026-12-21"
 },
 "inside llewin lewis|": {
 "url": "",
@@ -4042,6 +4042,14 @@
 "testigo de cargo|billy wilder": {
 "url": "https://image.tmdb.org/t/p/w780/zvhSdC8NmanfKdmE2em57Eei5TG.jpg",
 "t": "2026-12-20"
+},
+"historia de un vecindario|": {
+"url": "",
+"t": "2026-12-21"
+},
+"taxi driver|martin scorsese": {
+"url": "https://image.tmdb.org/t/p/w780/9G26DnAeMbA4sp58Gi0Vze6eQv4.jpg",
+"t": "2026-12-21"
 }
 },
 "sonidos opticos": {
@@ -5063,7 +5071,7 @@
 "capitulo xxxvii botanica musical sonidos que florecen": {
 "url": "",
 "fuente": "",
-"t": "2026-12-13",
+"t": "2026-12-21",
 "titulo": "Capítulo XXXVII: Botánica musical (sonidos que florecen)",
 "tmdb": true,
 "v": 3

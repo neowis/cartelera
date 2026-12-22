@@ -4070,6 +4070,46 @@
 "por un punado de dolares|sergio leone": {
 "url": "https://image.tmdb.org/t/p/w780/la1A6gknPnZd0bZgL6C7poN11v.jpg",
 "t": "2026-12-22"
+},
+"family game|": {
+"url": "https://image.tmdb.org/t/p/w780/9znuGejLUDldMZNM2F0wSEu4zQn.jpg",
+"t": "2026-12-22"
+},
+"and then|": {
+"url": "",
+"t": "2026-12-22"
+},
+"main theme|": {
+"url": "https://image.tmdb.org/t/p/w780/rT8mc772dBm23wYSA8xZ1oQLzPg.jpg",
+"t": "2026-12-22"
+},
+"love action in osaka|": {
+"url": "",
+"t": "2026-12-22"
+},
+"kitchen|": {
+"url": "",
+"t": "2026-12-22"
+},
+"mist|": {
+"url": "https://image.tmdb.org/t/p/w780/8gG0GP0TPnn91zIsNkwnQgBK8mh.jpg",
+"t": "2026-12-22"
+},
+"haru|": {
+"url": "https://image.tmdb.org/t/p/w780/gHuWrPgN8gEwpQzYT5XaBZselTj.jpg",
+"t": "2026-12-22"
+},
+"future memories last christmas|": {
+"url": "https://image.tmdb.org/t/p/w780/nc7qXDxWIpVJODzzYsfTWspjhNf.jpg",
+"t": "2026-12-22"
+},
+"lost paradise|": {
+"url": "https://image.tmdb.org/t/p/w780/dv0izO2YwvFvdDGZBONCRAf8HTO.jpg",
+"t": "2026-12-22"
+},
+"black house|": {
+"url": "https://image.tmdb.org/t/p/w780/6v4QXdEOcYchdHdPWLgCuJIikc9.jpg",
+"t": "2026-12-22"
 }
 },
 "sonidos opticos": {
@@ -5205,6 +5245,14 @@
 "fuente": "",
 "t": "2026-12-22",
 "titulo": "Cortometraje: calorcito vital",
+"tmdb": true,
+"v": 3
+},
+"love action in osaka": {
+"url": "",
+"fuente": "",
+"t": "2026-12-22",
+"titulo": "Love & Action in Osaka",
 "tmdb": true,
 "v": 3
 }

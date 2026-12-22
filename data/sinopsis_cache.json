@@ -3070,7 +3070,7 @@
 },
 "https://www.cinetecamadrid.com/programacion/cristal-oscuro-1": {
 "t": "",
-"d": "2026-11-21"
+"d": "2026-12-22"
 },
 "https://www.ecartelera.com/peliculas/hechizo-bienvenidos-a-hexe/": {
 "t": "Toda la información sobre 'Hechizo: Bienvenidos a Hexe' (2026): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Hechizo: Bienvenidos a Hexe'",
@@ -4904,6 +4904,16 @@
 "t": "En 1916, en pleno frente belga de la Primera Guerra Mundial, Pierre acaba de incorporarse al ejército con ganas de demostrar su valía. En la retaguardia conoce a Francis, que organiza espectáculos para levantar la moral de las tropas. Mientras la violencia arrecia, ambos buscan alguna forma de escapar —aunque sea por un instante— de la brutalidad de la guerra.",
 "d": "2026-12-21",
 "anio": "2026",
+"v": 3
+},
+"https://www.ecartelera.com/peliculas/por-un-punado-dolares/": {
+"t": "Toda la información sobre 'Por un puñado de dólares' (1964): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Por un puñado de dólares'",
+"d": "2026-12-22"
+},
+"tmdb|polar express|": {
+"t": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
+"d": "2026-12-22",
+"anio": "2004",
 "v": 3
 }
 }

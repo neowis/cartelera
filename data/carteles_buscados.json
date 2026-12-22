@@ -41,7 +41,7 @@
 "soledad no deseada": {
 "url": "",
 "fuente": "",
-"t": "2026-12-13",
+"t": "2026-12-22",
 "titulo": "Soledad No Deseada",
 "tmdb": true,
 "v": 3
@@ -1989,7 +1989,7 @@
 },
 "soledad no deseada|": {
 "url": "",
-"t": "2026-12-13"
+"t": "2026-12-22"
 },
 "memoria es nuestra|": {
 "url": "https://image.tmdb.org/t/p/w780/9DU1kj47uZBtEWDUV3qffpr4x17.jpg",
@@ -4058,6 +4058,18 @@
 "carol|todd haynes": {
 "url": "https://image.tmdb.org/t/p/w780/fjuwXnCTg54axtd4O3Mhpm5akts.jpg",
 "t": "2026-12-21"
+},
+"polar express|": {
+"url": "https://image.tmdb.org/t/p/w780/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
+"t": "2026-12-22"
+},
+"cortometraje calorcito vital|": {
+"url": "",
+"t": "2026-12-22"
+},
+"por un punado de dolares|sergio leone": {
+"url": "https://image.tmdb.org/t/p/w780/la1A6gknPnZd0bZgL6C7poN11v.jpg",
+"t": "2026-12-22"
 }
 },
 "sonidos opticos": {
@@ -5185,6 +5197,14 @@
 "fuente": "",
 "t": "2026-12-19",
 "titulo": "EN BARCELONA. Nominada a Mejor Película Documental: HISTORIAS DEL BUEN VALLE",
+"tmdb": true,
+"v": 3
+},
+"cortometraje calorcito vital": {
+"url": "",
+"fuente": "",
+"t": "2026-12-22",
+"titulo": "Cortometraje: calorcito vital",
 "tmdb": true,
 "v": 3
 }

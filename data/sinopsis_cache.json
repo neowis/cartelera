@@ -3026,7 +3026,7 @@
 },
 "https://www.golem.es/golem/pelicula/Puedes-verlo-todo-(V.O.S.E.)": {
 "t": "",
-"d": "2026-11-20"
+"d": "2026-12-23"
 },
 "https://www.golem.es/golem/pelicula/soulevements": {
 "t": "",
@@ -3100,7 +3100,7 @@
 },
 "https://www.cinetecamadrid.com/programacion/pesadilla-antes-de-navidad-0": {
 "t": "",
-"d": "2026-11-22"
+"d": "2026-12-23"
 },
 "https://www.ecartelera.com/peliculas/blade-runner-2049/": {
 "t": "Toda la información sobre 'Blade Runner 2049' (2017): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Blade Runner 2049'",
@@ -5014,6 +5014,76 @@
 "t": "A timid insurance agent investigates a possible insurance fraud case that involves a death. As the facts are slowly revealed, he becomes progressively more frightened.",
 "d": "2026-12-22",
 "anio": "1999",
+"v": 3
+},
+"https://salaberlanga.com/actividad/mur-murs/": {
+"t": "Mur Murs: documental ensayo sobre los murales de la ciudad de Los Ángeles. Un retrato de la vías de expresión de la cultura chicana y un...",
+"d": "2026-12-23"
+},
+"https://salaberlanga.com/actividad/sesion-cortometrajes/": {
+"t": "Sesión Cortometrajes: Meshes of the Afternoon, Cry when it happens y Get Out of the Car. Programado por Rocio Mesa",
+"d": "2026-12-23"
+},
+"https://salaberlanga.com/actividad/the-exiles/": {
+"t": "The Exiles: uno de los filmes más singulares del cine americano independiente, se restauró y redescubrió en el 2008. En paralelo a...",
+"d": "2026-12-23"
+},
+"https://www.academiadecine.com/actividades/nominada-a-mejor-pelicula-de-animacion-iv/": {
+"t": "Noticias. Estrenos. Festivales. Ciclos. Rodajes. Biblioteca. Coworking. Somos la Academia de las Artes y las Ciencias Cinematográficas.",
+"d": "2026-12-23"
+},
+"https://www.academiadecine.com/actividades/nominada-a-mejor-pelicula-de-animacion-v/": {
+"t": "Noticias. Estrenos. Festivales. Ciclos. Rodajes. Biblioteca. Coworking. Somos la Academia de las Artes y las Ciencias Cinematográficas.",
+"d": "2026-12-23"
+},
+"https://www.academiadecine.com/actividades/nominada-a-mejor-pelicula-documental-4-2/": {
+"t": "Noticias. Estrenos. Festivales. Ciclos. Rodajes. Biblioteca. Coworking. Somos la Academia de las Artes y las Ciencias Cinematográficas.",
+"d": "2026-12-23"
+},
+"https://www.academiadecine.com/actividades/nominada-a-mejor-pelicula-documental-4/": {
+"t": "Noticias. Estrenos. Festivales. Ciclos. Rodajes. Biblioteca. Coworking. Somos la Academia de las Artes y las Ciencias Cinematográficas.",
+"d": "2026-12-23"
+},
+"https://www.academiadecine.com/actividades/nominada-a-mejor-pelicula-documental-5/": {
+"t": "Noticias. Estrenos. Festivales. Ciclos. Rodajes. Biblioteca. Coworking. Somos la Academia de las Artes y las Ciencias Cinematográficas.",
+"d": "2026-12-23"
+},
+"https://www.ecartelera.com/peliculas/zero-a-d/": {
+"t": "Toda la información sobre 'Año cero: El nacimiento de Cristo' (2026): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Año cero: El nacimiento de Cristo'",
+"d": "2026-12-23"
+},
+"https://www.golem.es/golem/pelicula/Sucederá-esta-noche-(V.O.S.E.)": {
+"t": "",
+"d": "2026-12-23"
+},
+"tmdb|nominada a mejor pelicula de animacion tadeo jones y la lampara maravillosa|": {
+"t": "",
+"d": "2026-12-23",
+"anio": "",
+"v": 3
+},
+"tmdb|nominada a mejor pelicula documental jaleos|": {
+"t": "",
+"d": "2026-12-23",
+"anio": "",
+"v": 3
+},
+"tmdb|en barcelona nominada a mejor pelicula documental jaleos|": {
+"t": "",
+"d": "2026-12-23",
+"anio": "",
+"v": 3
+},
+"tmdb|nominada a mejor pelicula de animacion winnipeg el barco de la esperanza|": {
+"t": "",
+"d": "2026-12-23",
+"anio": "",
+"v": 3
+},
+"tmdb|nominada a mejor pelicula documental la pieta|": {
+"t": "",
+"d": "2026-12-23",
+"anio": "",
 "v": 3
 }
 }

@@ -4114,6 +4114,50 @@
 "caso de thomas crown|1968|": {
 "url": "https://image.tmdb.org/t/p/w780/goEqhvKY4S2iaxAcC8SW5VRbiad.jpg",
 "t": "2026-12-22"
+},
+"sucedera esta noche|": {
+"url": "https://image.tmdb.org/t/p/w780/q8AORcggSGKfxFxpIUEwetikbpz.jpg",
+"t": "2026-12-23"
+},
+"nominada a mejor pelicula de animacion tadeo jones y la lampara maravillosa|": {
+"url": "",
+"t": "2026-12-23"
+},
+"nominada a mejor pelicula documental jaleos|": {
+"url": "",
+"t": "2026-12-23"
+},
+"en barcelona nominada a mejor pelicula documental jaleos|": {
+"url": "",
+"t": "2026-12-23"
+},
+"nominada a mejor pelicula de animacion winnipeg el barco de la esperanza|": {
+"url": "",
+"t": "2026-12-23"
+},
+"nominada a mejor pelicula documental la pieta|": {
+"url": "",
+"t": "2026-12-23"
+},
+"exiles|": {
+"url": "",
+"t": "2026-12-23"
+},
+"mur murs|": {
+"url": "https://image.tmdb.org/t/p/w780/g57ALLWZU4XLE5coq9OWalTZBFF.jpg",
+"t": "2026-12-23"
+},
+"meshes of the afternoon cry when it happens y get out of the car 16mm vo ingles sin subtitulos|": {
+"url": "",
+"t": "2026-12-23"
+},
+"grandes exitos de la musica en el cine|": {
+"url": "",
+"t": "2026-12-23"
+},
+"ano cero el nacimiento de cristo|alejandro monteverde": {
+"url": "https://image.tmdb.org/t/p/w780/pMwZH2IF5fJvuVGPeQVL9wvinsZ.jpg",
+"t": "2026-12-23"
 }
 },
 "sonidos opticos": {
@@ -5257,6 +5301,54 @@
 "fuente": "",
 "t": "2026-12-22",
 "titulo": "Love & Action in Osaka",
+"tmdb": true,
+"v": 3
+},
+"nominada a mejor pelicula de animacion tadeo jones y la lampara maravillosa": {
+"url": "",
+"fuente": "",
+"t": "2026-12-23",
+"titulo": "Nominada a Mejor Película de Animación: TADEO JONES Y LA LÁMPARA MARAVILLOSA",
+"tmdb": true,
+"v": 3
+},
+"nominada a mejor pelicula documental jaleos": {
+"url": "",
+"fuente": "",
+"t": "2026-12-23",
+"titulo": "Nominada a Mejor Película Documental: JALEOS",
+"tmdb": true,
+"v": 3
+},
+"en barcelona nominada a mejor pelicula documental jaleos": {
+"url": "",
+"fuente": "",
+"t": "2026-12-23",
+"titulo": "EN BARCELONA. Nominada a Mejor Película Documental: JALEOS",
+"tmdb": true,
+"v": 3
+},
+"nominada a mejor pelicula de animacion winnipeg el barco de la esperanza": {
+"url": "",
+"fuente": "",
+"t": "2026-12-23",
+"titulo": "Nominada a Mejor Película de Animación: WINNIPEG, EL BARCO DE LA ESPERANZA",
+"tmdb": true,
+"v": 3
+},
+"nominada a mejor pelicula documental la pieta": {
+"url": "",
+"fuente": "",
+"t": "2026-12-23",
+"titulo": "Nominada a Mejor Película Documental: LA PIETÀ",
+"tmdb": true,
+"v": 3
+},
+"grandes exitos de la musica en el cine": {
+"url": "",
+"fuente": "",
+"t": "2026-12-23",
+"titulo": "Grandes éxitos de la música en el cine",
 "tmdb": true,
 "v": 3
 }

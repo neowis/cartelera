@@ -4190,6 +4190,14 @@
 "en barcelona nominadas 41 premios goya a mejor cortometraje de ficcion|": {
 "url": "",
 "t": "2026-12-24"
+},
+"tigre|2025|": {
+"url": "",
+"t": "2026-12-24"
+},
+"rose|2026|": {
+"url": "https://image.tmdb.org/t/p/w780/lXumhtgMOxA3aqocplC8YIMwOv8.jpg",
+"t": "2026-12-24"
 }
 },
 "sonidos opticos": {
@@ -5405,6 +5413,14 @@
 "fuente": "",
 "t": "2026-12-24",
 "titulo": "EN BARCELONA: Nominadas 41 Premios Goya a Mejor Cortometraje de Ficción",
+"tmdb": true,
+"v": 3
+},
+"tigre|2025": {
+"url": "",
+"fuente": "",
+"t": "2026-12-24",
+"titulo": "El tigre",
 "tmdb": true,
 "v": 3
 }

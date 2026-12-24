@@ -3888,8 +3888,8 @@
 "t": "2026-12-16"
 },
 "ebullicion|": {
-"url": "",
-"t": "2026-12-16"
+"url": "https://image.tmdb.org/t/p/w780/2bHnJwDYsEU2onXlpehbw9ubDJA.jpg",
+"t": "2026-12-24"
 },
 "plaza nueva a las diez|": {
 "url": "https://image.tmdb.org/t/p/w780/7vxzmt0J6rGg7q5cePRVYTPhUdO.jpg",
@@ -3897,11 +3897,11 @@
 },
 "diarios de ozu|": {
 "url": "",
-"t": "2026-12-16"
+"t": "2026-12-24"
 },
 "principios de verano|": {
 "url": "",
-"t": "2026-12-16"
+"t": "2026-12-24"
 },
 "dune parte tres|": {
 "url": "https://image.tmdb.org/t/p/w780/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
@@ -3937,7 +3937,7 @@
 },
 "nominada a mejor pelicula documental historias del buena valle|": {
 "url": "",
-"t": "2026-12-16"
+"t": "2026-12-24"
 },
 "origen de los guardianes|": {
 "url": "https://image.tmdb.org/t/p/w780/deTVL9lgx1yegoN4JXSdRcrVr6m.jpg",
@@ -3973,7 +3973,7 @@
 },
 "chicho o mientras el cuerpo aguante una comedia didactica version remasterizada|": {
 "url": "",
-"t": "2026-12-16"
+"t": "2026-12-24"
 },
 "cartas de estado|ilker catak": {
 "url": "https://image.tmdb.org/t/p/w780/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
@@ -4166,6 +4166,30 @@
 "2046|wong kar wai": {
 "url": "https://image.tmdb.org/t/p/w780/93i0MALIu2r1IxTOp4gLsWmgWrC.jpg",
 "t": "2026-12-23"
+},
+"shin chan los adultos contraatacan|": {
+"url": "https://image.tmdb.org/t/p/w780/oNQtp6X9IvGVlPvtrGcuq7pvX2d.jpg",
+"t": "2026-12-24"
+},
+"crepusculo en tokio|": {
+"url": "https://image.tmdb.org/t/p/w780/6fzWFbdqqhdpCHoKX45ahZgLMMO.jpg",
+"t": "2026-12-24"
+},
+"like asura|": {
+"url": "https://image.tmdb.org/t/p/w780/2VQHoHYBjv0vuxtdTIBehyhkhhw.jpg",
+"t": "2026-12-24"
+},
+"en barcelona nominada a mejor pelicula documental la pieta|": {
+"url": "",
+"t": "2026-12-24"
+},
+"en barcelona nominadas 41 premios goya a mejor cortometraje documental y de animacion|": {
+"url": "",
+"t": "2026-12-24"
+},
+"en barcelona nominadas 41 premios goya a mejor cortometraje de ficcion|": {
+"url": "",
+"t": "2026-12-24"
 }
 },
 "sonidos opticos": {
@@ -5259,7 +5283,7 @@
 "nominada a mejor pelicula documental historias del buena valle": {
 "url": "",
 "fuente": "",
-"t": "2026-12-16",
+"t": "2026-12-24",
 "titulo": "Nominada a Mejor Película Documental: HISTORIAS DEL BUENA VALLE",
 "tmdb": true,
 "v": 3
@@ -5357,6 +5381,30 @@
 "fuente": "",
 "t": "2026-12-23",
 "titulo": "Grandes éxitos de la música en el cine",
+"tmdb": true,
+"v": 3
+},
+"en barcelona nominada a mejor pelicula documental la pieta": {
+"url": "",
+"fuente": "",
+"t": "2026-12-24",
+"titulo": "EN BARCELONA. Nominada a Mejor Película Documental: LA PIETÀ",
+"tmdb": true,
+"v": 3
+},
+"en barcelona nominadas 41 premios goya a mejor cortometraje documental y de animacion": {
+"url": "",
+"fuente": "",
+"t": "2026-12-24",
+"titulo": "EN BARCELONA: Nominadas 41 Premios Goya a Mejor Cortometraje Documental y de Animación",
+"tmdb": true,
+"v": 3
+},
+"en barcelona nominadas 41 premios goya a mejor cortometraje de ficcion": {
+"url": "",
+"fuente": "",
+"t": "2026-12-24",
+"titulo": "EN BARCELONA: Nominadas 41 Premios Goya a Mejor Cortometraje de Ficción",
 "tmdb": true,
 "v": 3
 }

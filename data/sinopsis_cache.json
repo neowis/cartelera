@@ -3206,7 +3206,7 @@
 },
 "https://www.cinetecamadrid.com/programacion/los-telenecos-conquistan-manhattan": {
 "t": "",
-"d": "2026-11-25"
+"d": "2026-12-26"
 },
 "https://www.golem.es/golem/pelicula/Salen-las-lobas": {
 "t": "",
@@ -3246,7 +3246,7 @@
 },
 "https://www.circulobellasartes.com/ciclos-cine/peliculas/club-kid/": {
 "t": "",
-"d": "2026-11-25"
+"d": "2026-12-26"
 },
 "https://www.circulobellasartes.com/ciclos-cine/peliculas/el-samurai-y-el-prisionero/": {
 "t": "",
@@ -5165,5 +5165,15 @@
 "https://www.ecartelera.com/peliculas/close-2022/": {
 "t": "Toda la información sobre 'Close' (2022): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Close'",
 "d": "2026-12-25"
+},
+"https://www.cinetecamadrid.com/programacion/tokio-ga": {
+"t": "",
+"d": "2026-12-26"
+},
+"tmdb|tokio ga|": {
+"t": "Wim Wenders se acerca hasta el universo creador y el paisaje vital de Yasujiro Ozu, uno de los pilares fundamentales del cine japonés. Pero el realizador alemán no se limita a reflejar lo que inspiró a Ozu, sino también a radiografiar un país en continua metamorfosis.",
+"d": "2026-12-26",
+"anio": "1985",
+"v": 3
 }
 }

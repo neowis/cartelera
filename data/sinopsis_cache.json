@@ -3310,7 +3310,7 @@
 },
 "https://www.cinetecamadrid.com/programacion/dentro-del-laberinto-1": {
 "t": "",
-"d": "2026-11-26"
+"d": "2026-12-27"
 },
 "tmdb|dentro del laberinto|": {
 "t": "Sarah debe atravesar un laberinto para rescatar a su hermano pequeño, que ha sido secuestrado por los duendes y está en manos del poderoso rey Jareth. La niña descubre que ha llegado a un lugar donde las cosas no son siempre lo que parecen.",
@@ -5173,6 +5173,30 @@
 "tmdb|tokio ga|": {
 "t": "Wim Wenders se acerca hasta el universo creador y el paisaje vital de Yasujiro Ozu, uno de los pilares fundamentales del cine japonés. Pero el realizador alemán no se limita a reflejar lo que inspiró a Ozu, sino también a radiografiar un país en continua metamorfosis.",
 "d": "2026-12-26",
+"anio": "1985",
+"v": 3
+},
+"https://www.cinetecamadrid.com/programacion/ak-akira-kurosawa-0": {
+"t": "",
+"d": "2026-12-27"
+},
+"https://www.cinetecamadrid.com/programacion/cima-proyecta-maria-y-los-demas-el-palacio-de-la-luna": {
+"t": "",
+"d": "2026-12-27"
+},
+"https://www.ecartelera.com/peliculas/river-2026/": {
+"t": "Toda la información sobre 'River' (2026): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'River'",
+"d": "2026-12-27"
+},
+"tmdb|cima proyecta maria y los demas el palacio de la luna|": {
+"t": "",
+"d": "2026-12-27",
+"anio": "",
+"v": 3
+},
+"tmdb|a k akira kurosawa|": {
+"t": "Una crónica íntima del rodaje de «Ran» (1985), película dirigida por el mítico cineasta japonés Akira Kurosawa.",
+"d": "2026-12-27",
 "anio": "1985",
 "v": 3
 }

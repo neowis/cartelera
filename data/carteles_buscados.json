@@ -4017,7 +4017,7 @@
 },
 "en barcelona nominada a mejor pelicula documental historias del buen valle|": {
 "url": "",
-"t": "2026-12-19"
+"t": "2026-12-27"
 },
 "falling lessons|": {
 "url": "https://image.tmdb.org/t/p/w780/q99NyhsB4z6kkSKIu3e8rxZlPXS.jpg",
@@ -4210,6 +4210,18 @@
 "tokio ga|": {
 "url": "https://image.tmdb.org/t/p/w780/xegKL9C46PqyUEik3s9Py3W2Ina.jpg",
 "t": "2026-12-26"
+},
+"cima proyecta maria y los demas el palacio de la luna|": {
+"url": "",
+"t": "2026-12-27"
+},
+"a k akira kurosawa|": {
+"url": "https://image.tmdb.org/t/p/w780/5qgpgsS9f5B7fNiqTKRfbwuc2R6.jpg",
+"t": "2026-12-27"
+},
+"river|joshua giuliano": {
+"url": "https://image.tmdb.org/t/p/w780/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
+"t": "2026-12-27"
 }
 },
 "sonidos opticos": {
@@ -5335,7 +5347,7 @@
 "en barcelona nominada a mejor pelicula documental historias del buen valle": {
 "url": "",
 "fuente": "",
-"t": "2026-12-19",
+"t": "2026-12-27",
 "titulo": "EN BARCELONA. Nominada a Mejor Película Documental: HISTORIAS DEL BUEN VALLE",
 "tmdb": true,
 "v": 3
@@ -5433,6 +5445,14 @@
 "fuente": "",
 "t": "2026-12-24",
 "titulo": "El tigre",
+"tmdb": true,
+"v": 3
+},
+"cima proyecta maria y los demas el palacio de la luna": {
+"url": "",
+"fuente": "",
+"t": "2026-12-27",
+"titulo": "CIMA Proyecta: María y los demás + El palacio de la luna",
 "tmdb": true,
 "v": 3
 }

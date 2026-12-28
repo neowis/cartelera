@@ -3541,7 +3541,7 @@
 },
 "cuento de invierno|": {
 "url": "",
-"t": "2026-12-20"
+"t": "2026-12-28"
 },
 "principiantes|": {
 "url": "https://image.tmdb.org/t/p/w780/g5rpbPyvv5h0DtSYy8lwicn3RVq.jpg",
@@ -4222,6 +4222,18 @@
 "river|joshua giuliano": {
 "url": "https://image.tmdb.org/t/p/w780/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
 "t": "2026-12-27"
+},
+"guerra|jose oliveira y marta ramos": {
+"url": "https://image.tmdb.org/t/p/w780/ddDLYj7joOrac5zQgPwilkqHylK.jpg",
+"t": "2026-12-28"
+},
+"walkabout|nicolas roeg": {
+"url": "https://image.tmdb.org/t/p/w780/24vooYt5StgtgcQObVr1GHuM5gy.jpg",
+"t": "2026-12-28"
+},
+"genesis|jose oliveira y marta ramos": {
+"url": "",
+"t": "2026-12-28"
 }
 },
 "sonidos opticos": {
@@ -5453,6 +5465,14 @@
 "fuente": "",
 "t": "2026-12-27",
 "titulo": "CIMA Proyecta: María y los demás + El palacio de la luna",
+"tmdb": true,
+"v": 3
+},
+"genesis": {
+"url": "",
+"fuente": "",
+"t": "2026-12-28",
+"titulo": "Génesis",
 "tmdb": true,
 "v": 3
 }

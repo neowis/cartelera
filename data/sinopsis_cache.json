@@ -5199,5 +5199,35 @@
 "d": "2026-12-27",
 "anio": "1985",
 "v": 3
+},
+"https://www.circulobellasartes.com/ciclos-cine/peliculas/genesis/": {
+"t": "",
+"d": "2026-12-28"
+},
+"https://www.circulobellasartes.com/ciclos-cine/peliculas/guerra/": {
+"t": "",
+"d": "2026-12-28"
+},
+"https://www.circulobellasartes.com/ciclos-cine/peliculas/walkabout/": {
+"t": "",
+"d": "2026-12-28"
+},
+"tmdb|guerra|": {
+"t": "",
+"d": "2026-12-28",
+"anio": "2020",
+"v": 3
+},
+"tmdb|walkabout|": {
+"t": "Dos niños vagan por el desierto australiano, abandonados a su suerte, tras haberse suicidado su padre. Allí conocerán a un aborigen.",
+"d": "2026-12-28",
+"anio": "1971",
+"v": 3
+},
+"tmdb|genesis|": {
+"t": "",
+"d": "2026-12-28",
+"anio": "",
+"v": 3
 }
 }

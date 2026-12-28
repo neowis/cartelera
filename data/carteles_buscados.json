@@ -3829,7 +3829,7 @@
 },
 "valle de la fuenfria|": {
 "url": "",
-"t": "2026-12-20"
+"t": "2026-12-28"
 },
 "charlie el superperro|shea wageman": {
 "url": "https://image.tmdb.org/t/p/w780/4EQZV1gne05R8UT217BBu59WeJr.jpg",
@@ -4233,6 +4233,14 @@
 },
 "genesis|jose oliveira y marta ramos": {
 "url": "",
+"t": "2026-12-28"
+},
+"espejos n o 3|2025|": {
+"url": "https://image.tmdb.org/t/p/w780/xzb0p9ee5wBqMV2Z0ykx9XczgU5.jpg",
+"t": "2026-12-28"
+},
+"faro|angeles hernandez": {
+"url": "https://image.tmdb.org/t/p/w780/atwJGO4Ks8k9aUcGN968YFvnwbB.jpg",
 "t": "2026-12-28"
 }
 },
@@ -5247,7 +5255,7 @@
 "valle de la fuenfria": {
 "url": "",
 "fuente": "",
-"t": "2026-12-20",
+"t": "2026-12-28",
 "titulo": "Valle de la Fuenfría",
 "tmdb": true,
 "v": 3

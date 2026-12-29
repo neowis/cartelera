@@ -1254,7 +1254,7 @@
 },
 "tmdb|isla indomita|": {
 "t": "",
-"d": "2026-11-03",
+"d": "2026-12-29",
 "anio": "",
 "v": 3
 },
@@ -3702,7 +3702,7 @@
 },
 "https://www.cinetecamadrid.com/programacion/los-telenecos-en-cuento-de-navidad": {
 "t": "",
-"d": "2026-11-28"
+"d": "2026-12-29"
 },
 "tmdb|telenecos en cuento de navidad|": {
 "t": "El clásico 'Cuento de Navidad' de Charles Dickens brilla con humor y fantasía en las manos de los siempre divertidos Teleñecos. Michael Caine da vida al avaro Mr. Scrooge, en una excelente interpretación que sin embargo no se caracteriza por su buen humor. La noche de navidad los fantasmas visitan a Scrooge y lo transportan a su pasado, presente y futuro, ofreciéndole un panorama muy poco alentador...",
@@ -5233,5 +5233,43 @@
 "https://www.ecartelera.com/peliculas/el-faro/": {
 "t": "Toda la información sobre 'Faro' (2023): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Faro'",
 "d": "2026-12-28"
+},
+"https://www.cinetecamadrid.com/programacion/el-combate-de-keiko": {
+"t": "",
+"d": "2026-12-29"
+},
+"https://www.cinetecamadrid.com/programacion/isla-indomita": {
+"t": "",
+"d": "2026-12-29"
+},
+"https://www.ecartelera.com/peliculas/misterioso-asesinato-en-manhattan/": {
+"t": "Toda la información sobre 'Misterioso asesinato en Manhattan' (1993): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Misterioso asesinato en Manhattan'",
+"d": "2026-12-29"
+},
+"https://www.golem.es/golem/pelicula/Cobarde-(V.O.S.E.)": {
+"t": "",
+"d": "2026-12-29"
+},
+"https://www.golem.es/golem/pelicula/Ink.-El-escándalo-es-noticia--(V.O.S.E.)": {
+"t": "",
+"d": "2026-12-29"
+},
+"tmdb|combate de keiko|": {
+"t": "",
+"d": "2026-12-29",
+"anio": "2022",
+"v": 3
+},
+"tmdb|ink el escandalo es noticia|": {
+"t": "A finales de la década de 1960, en Gran Bretaña, el magnate de los medios de comunicación Rupert Murdoch adquiere el periódico The Sun, que atravesaba dificultades, y se propone cambiar su rumbo editorial y noticioso por completo. Junto al director Larry Lamb, Murdoch reinventa el periódico como un tabloide atrevido y provocador, cambiando el panorama del periodismo británico y sentando las bases de un imperio mediático.",
+"d": "2026-12-29",
+"anio": "2026",
+"v": 3
+},
+"tmdb|joyas de cine|": {
+"t": "",
+"d": "2026-12-29",
+"anio": "",
+"v": 3
 }
 }

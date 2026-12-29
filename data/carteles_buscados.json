@@ -63,7 +63,7 @@
 "prevencion del duelo complicado": {
 "url": "",
 "fuente": "",
-"t": "2026-12-21",
+"t": "2026-12-29",
 "titulo": "Prevención del duelo complicado",
 "tmdb": true,
 "v": 3
@@ -87,7 +87,7 @@
 "andrzej zulawski el amor sin limites": {
 "url": "",
 "fuente": "",
-"t": "2026-12-21",
+"t": "2026-12-29",
 "titulo": "Andrzej Zulawski, El amor sin límites",
 "tmdb": true,
 "v": 3
@@ -1961,7 +1961,7 @@
 },
 "andrzej zulawski el amor sin limites|": {
 "url": "",
-"t": "2026-12-21"
+"t": "2026-12-29"
 },
 "shrek 2|": {
 "url": "https://image.tmdb.org/t/p/w780/knRt4E8KyfwEv0SVu9LsLvD28IQ.jpg",
@@ -1981,7 +1981,7 @@
 },
 "prevencion del duelo complicado|": {
 "url": "",
-"t": "2026-12-21"
+"t": "2026-12-29"
 },
 "mejores peliculas de la historia del cine|": {
 "url": "",
@@ -3845,7 +3845,7 @@
 },
 "capitulo xxxvii botanica musical sonidos que florecen|": {
 "url": "",
-"t": "2026-12-21"
+"t": "2026-12-29"
 },
 "inside llewin lewis|": {
 "url": "",
@@ -4045,7 +4045,7 @@
 },
 "historia de un vecindario|": {
 "url": "",
-"t": "2026-12-21"
+"t": "2026-12-29"
 },
 "taxi driver|martin scorsese": {
 "url": "https://image.tmdb.org/t/p/w780/9G26DnAeMbA4sp58Gi0Vze6eQv4.jpg",
@@ -4242,6 +4242,50 @@
 "faro|angeles hernandez": {
 "url": "https://image.tmdb.org/t/p/w780/atwJGO4Ks8k9aUcGN968YFvnwbB.jpg",
 "t": "2026-12-28"
+},
+"combate de keiko|": {
+"url": "https://image.tmdb.org/t/p/w780/hCU3phY5rYcMoUOTWO0ObW0vV0O.jpg",
+"t": "2026-12-29"
+},
+"isla indomita|": {
+"url": "https://image.tmdb.org/t/p/w780/4dq0NnTs4OYerfxVmk7dN6k9nAW.jpg",
+"t": "2026-12-29"
+},
+"cobarde|": {
+"url": "https://image.tmdb.org/t/p/w780/uN8NTdWa6TfPCa9kJWwh8fKJn8Z.jpg",
+"t": "2026-12-29"
+},
+"ink el escandalo es noticia|": {
+"url": "https://image.tmdb.org/t/p/w780/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
+"t": "2026-12-29"
+},
+"joyas de cine|": {
+"url": "",
+"t": "2026-12-29"
+},
+"variaciones de violeta|": {
+"url": "",
+"t": "2026-12-29"
+},
+"batracios|": {
+"url": "https://image.tmdb.org/t/p/w780/iqgD26bHXuJcuksanjZfzexty9N.jpg",
+"t": "2026-12-29"
+},
+"cuatro hijos|1928|": {
+"url": "https://image.tmdb.org/t/p/w780/vNhHMc7xa2X96fX4akmxo6LmYHt.jpg",
+"t": "2026-12-29"
+},
+"ring|1927|": {
+"url": "https://image.tmdb.org/t/p/w780/8gIxtE93oWuMiUgqPR2Ku9VmAka.jpg",
+"t": "2026-12-29"
+},
+"una chica en cada puerto|1928|": {
+"url": "https://image.tmdb.org/t/p/w780/kaIyUSHMimpUGXfTtMlif22Giwa.jpg",
+"t": "2026-12-29"
+},
+"misterioso asesinato en manhattan|woody allen": {
+"url": "https://image.tmdb.org/t/p/w780/8eNHNCThbQkHtWrwZcrrtWGQvWB.jpg",
+"t": "2026-12-29"
 }
 },
 "sonidos opticos": {
@@ -5263,7 +5307,7 @@
 "capitulo xxxvii botanica musical sonidos que florecen": {
 "url": "",
 "fuente": "",
-"t": "2026-12-21",
+"t": "2026-12-29",
 "titulo": "Capítulo XXXVII: Botánica musical (sonidos que florecen)",
 "tmdb": true,
 "v": 3
@@ -5481,6 +5525,22 @@
 "fuente": "",
 "t": "2026-12-28",
 "titulo": "Génesis",
+"tmdb": true,
+"v": 3
+},
+"joyas de cine": {
+"url": "",
+"fuente": "",
+"t": "2026-12-29",
+"titulo": "Joyas de cine",
+"tmdb": true,
+"v": 3
+},
+"variaciones de violeta": {
+"url": "",
+"fuente": "",
+"t": "2026-12-29",
+"titulo": "Las Variaciones de Violeta",
 "tmdb": true,
 "v": 3
 }

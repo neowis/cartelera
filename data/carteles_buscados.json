@@ -41,7 +41,7 @@
 "soledad no deseada": {
 "url": "",
 "fuente": "",
-"t": "2026-12-22",
+"t": "2026-12-30",
 "titulo": "Soledad No Deseada",
 "tmdb": true,
 "v": 3
@@ -1989,7 +1989,7 @@
 },
 "soledad no deseada|": {
 "url": "",
-"t": "2026-12-22"
+"t": "2026-12-30"
 },
 "memoria es nuestra|": {
 "url": "https://image.tmdb.org/t/p/w780/9DU1kj47uZBtEWDUV3qffpr4x17.jpg",
@@ -4065,7 +4065,7 @@
 },
 "cortometraje calorcito vital|": {
 "url": "",
-"t": "2026-12-22"
+"t": "2026-12-30"
 },
 "por un punado de dolares|sergio leone": {
 "url": "https://image.tmdb.org/t/p/w780/la1A6gknPnZd0bZgL6C7poN11v.jpg",
@@ -4076,8 +4076,8 @@
 "t": "2026-12-22"
 },
 "and then|": {
-"url": "",
-"t": "2026-12-22"
+"url": "https://image.tmdb.org/t/p/w780/4qih3JeneA3QooN0sDa26aGBuPZ.jpg",
+"t": "2026-12-30"
 },
 "main theme|": {
 "url": "https://image.tmdb.org/t/p/w780/rT8mc772dBm23wYSA8xZ1oQLzPg.jpg",
@@ -4085,11 +4085,11 @@
 },
 "love action in osaka|": {
 "url": "",
-"t": "2026-12-22"
+"t": "2026-12-30"
 },
 "kitchen|": {
 "url": "",
-"t": "2026-12-22"
+"t": "2026-12-30"
 },
 "mist|": {
 "url": "https://image.tmdb.org/t/p/w780/8gG0GP0TPnn91zIsNkwnQgBK8mh.jpg",
@@ -4290,6 +4290,150 @@
 "charlie el superperro|": {
 "url": "https://image.tmdb.org/t/p/w780/4EQZV1gne05R8UT217BBu59WeJr.jpg",
 "t": "2026-12-29"
+},
+"all the long nights|": {
+"url": "https://image.tmdb.org/t/p/w780/cihErynZk0v0A0xKlMMg6tb9zfJ.jpg",
+"t": "2026-12-30"
+},
+"escuela de rock|2003|richard linklater": {
+"url": "https://image.tmdb.org/t/p/w780/kdD0K41KJrjcSqXMOh9Z4RMTauE.jpg",
+"t": "2026-12-30"
+},
+"l atalante|1934|jean vigo": {
+"url": "https://image.tmdb.org/t/p/w780/vpaY2ajGa7C7CC8gnsdZltJlVS.jpg",
+"t": "2026-12-30"
+},
+"infierno de cobardes|1973|clint eastwood": {
+"url": "https://image.tmdb.org/t/p/w780/wjDXOhds3c0is5gGkBpxy0EjuI6.jpg",
+"t": "2026-12-30"
+},
+"rojo y negro|1942|carlos arevalo": {
+"url": "https://image.tmdb.org/t/p/w780/b8kXxhIoRrqrq3XQIXUcyPL4C2Z.jpg",
+"t": "2026-12-30"
+},
+"fuera de la ley|1976|clint eastwood": {
+"url": "https://image.tmdb.org/t/p/w780/5TzrWk1mSoavRcdkNEhVpKftICv.jpg",
+"t": "2026-12-30"
+},
+"soldados de salamina|2002|david trueba": {
+"url": "https://image.tmdb.org/t/p/w780/ycEljLoDhSHPFCHyLnlrP4dodBQ.jpg",
+"t": "2026-12-30"
+},
+"primavera en otono|1973|clint eastwood": {
+"url": "https://image.tmdb.org/t/p/w780/aMsaJLP3DGnzbnEZvi3gENjufCx.jpg",
+"t": "2026-12-30"
+},
+"licencia para matar|1975|clint eastwood": {
+"url": "https://image.tmdb.org/t/p/w780/ycvgMXmW3zAIHhRHuVlHp9n19a6.jpg",
+"t": "2026-12-30"
+},
+"viaje de carol|2002|imanol uribe": {
+"url": "https://image.tmdb.org/t/p/w780/jSFezLcls2vmfuWEoOgk9zeLoP4.jpg",
+"t": "2026-12-30"
+},
+"shadows|1959|john cassavetes": {
+"url": "https://image.tmdb.org/t/p/w780/chslxRpPYIvdQN5SrI7K2G5pMCE.jpg",
+"t": "2026-12-30"
+},
+"frente de madrid|1940|edgar neville": {
+"url": "https://image.tmdb.org/t/p/w780/uximOlcrqClCwndQE9JWK0kEonp.jpg",
+"t": "2026-12-30"
+},
+"avia el jardin de la memoria|2025|rodrigo imaz": {
+"url": "https://image.tmdb.org/t/p/w780/uJnHNKFxgI92WCKDcURx4mRUk1L.jpg",
+"t": "2026-12-30"
+},
+"lolita|1962|stanley kubrick": {
+"url": "https://image.tmdb.org/t/p/w780/3VVvm1EhGWAxRX0SjizQvNWobcH.jpg",
+"t": "2026-12-30"
+},
+"sing street|2016|john carney": {
+"url": "https://image.tmdb.org/t/p/w780/iKoje7m27iCOAxvfhQQKNolXts7.jpg",
+"t": "2026-12-30"
+},
+"bronco billy|1980|clint eastwood": {
+"url": "https://image.tmdb.org/t/p/w780/pVX6nBUytfFVkGFeMNfdN3XOBW7.jpg",
+"t": "2026-12-30"
+},
+"ascensor para el cadalso|1958|louis malle": {
+"url": "https://image.tmdb.org/t/p/w780/kDeqKN54ATMs78bhaJAay9iDN3r.jpg",
+"t": "2026-12-30"
+},
+"sierra de teruel|1939|andre malraux": {
+"url": "https://image.tmdb.org/t/p/w780/wedXLgoUdMoni4gwzQcqCgg92Mi.jpg",
+"t": "2026-12-30"
+},
+"diario para mis hijos|1984|marta meszaros": {
+"url": "https://image.tmdb.org/t/p/w780/cZHjEIYrhU7ctt1eagcX7n0YoDp.jpg",
+"t": "2026-12-30"
+},
+"bled number one|2006|rabah ameur zaimeche": {
+"url": "https://image.tmdb.org/t/p/w780/jBtiZVKsjxHO3bx8TLlKTu8Kmoi.jpg",
+"t": "2026-12-30"
+},
+"aventurero de medianoche|1982|clint eastwood": {
+"url": "https://image.tmdb.org/t/p/w780/iLQJxj0Tjm9FmlO2XGoHfDlHBtJ.jpg",
+"t": "2026-12-30"
+},
+"dont look back|1967|d a pennebaker": {
+"url": "https://image.tmdb.org/t/p/w780/2kd5XfH2MhFlChq7DkjxWBLoYPF.jpg",
+"t": "2026-12-30"
+},
+"fuga de alcatraz|1979|don siegel": {
+"url": "https://image.tmdb.org/t/p/w780/3UWuFh0zYNnFGSoQY8DGplSjiW8.jpg",
+"t": "2026-12-30"
+},
+"scenario|2024|jean luc godard": {
+"url": "https://image.tmdb.org/t/p/w780/4G0zKpPS7AS6vzHzMgKzw3ia9Lo.jpg",
+"t": "2026-12-30"
+},
+"primeros rodajes de operadores extranjeros y locales|1906|vv aa": {
+"url": "",
+"t": "2026-12-30"
+},
+"caja de resistencia|2024|alejandro alvarado jodar concha barquero": {
+"url": "https://image.tmdb.org/t/p/w780/ml2V4veRkzQppniEiaZ0uqj0gRM.jpg",
+"t": "2026-12-30"
+},
+"ten|2002|abbas kiarostami": {
+"url": "https://image.tmdb.org/t/p/w780/6qOJ6COcbJ3X8JmZI6A7VroGsn2.jpg",
+"t": "2026-12-30"
+},
+"rocio|1980|fernando ruiz vergara": {
+"url": "https://image.tmdb.org/t/p/w780/icUepNAxLlexA5sPWxms2tH5Ll1.jpg",
+"t": "2026-12-30"
+},
+"nominada a mejor pelicula europea coward|": {
+"url": "",
+"t": "2026-12-30"
+},
+"nominadas 41 premios goya amarga navidad|": {
+"url": "",
+"t": "2026-12-30"
+},
+"nominadas 41 premios goya a mejor direccion novel corredora|": {
+"url": "",
+"t": "2026-12-30"
+},
+"nominada a mejor pelicula europea fatherland|": {
+"url": "",
+"t": "2026-12-30"
+},
+"nominadas 41 premios goya sacamantecas|": {
+"url": "",
+"t": "2026-12-30"
+},
+"nominadas 41 premios goya a mejor direccion novel esta soledad|": {
+"url": "",
+"t": "2026-12-30"
+},
+"ham on rye|": {
+"url": "https://image.tmdb.org/t/p/w780/8dweXTd42NUZ9cKYh83QZgx2xEK.jpg",
+"t": "2026-12-30"
+},
+"perfectos conocidos|javier fesser": {
+"url": "https://image.tmdb.org/t/p/w780/hSjidwka95sEJrNGU3MzaSAOMAc.jpg",
+"t": "2026-12-30"
 }
 },
 "sonidos opticos": {
@@ -5423,7 +5567,7 @@
 "cortometraje calorcito vital": {
 "url": "",
 "fuente": "",
-"t": "2026-12-22",
+"t": "2026-12-30",
 "titulo": "Cortometraje: calorcito vital",
 "tmdb": true,
 "v": 3
@@ -5431,7 +5575,7 @@
 "love action in osaka": {
 "url": "",
 "fuente": "",
-"t": "2026-12-22",
+"t": "2026-12-30",
 "titulo": "Love & Action in Osaka",
 "tmdb": true,
 "v": 3
@@ -5545,6 +5689,62 @@
 "fuente": "",
 "t": "2026-12-29",
 "titulo": "Las Variaciones de Violeta",
+"tmdb": true,
+"v": 3
+},
+"primeros rodajes de operadores extranjeros y locales|1906": {
+"url": "",
+"fuente": "",
+"t": "2026-12-30",
+"titulo": "Primeros rodajes de operadores extranjeros y locales",
+"tmdb": true,
+"v": 3
+},
+"nominada a mejor pelicula europea coward": {
+"url": "",
+"fuente": "",
+"t": "2026-12-30",
+"titulo": "Nominada a Mejor Película Europea: COWARD",
+"tmdb": true,
+"v": 3
+},
+"nominadas 41 premios goya amarga navidad": {
+"url": "",
+"fuente": "",
+"t": "2026-12-30",
+"titulo": "Nominadas 41 Premios Goya: AMARGA NAVIDAD",
+"tmdb": true,
+"v": 3
+},
+"nominadas 41 premios goya a mejor direccion novel corredora": {
+"url": "",
+"fuente": "",
+"t": "2026-12-30",
+"titulo": "Nominadas 41 Premios Goya a Mejor Dirección Novel: CORREDORA",
+"tmdb": true,
+"v": 3
+},
+"nominada a mejor pelicula europea fatherland": {
+"url": "",
+"fuente": "",
+"t": "2026-12-30",
+"titulo": "Nominada a Mejor Película Europea: FATHERLAND",
+"tmdb": true,
+"v": 3
+},
+"nominadas 41 premios goya sacamantecas": {
+"url": "",
+"fuente": "",
+"t": "2026-12-30",
+"titulo": "Nominadas 41 Premios Goya: SACAMANTECAS",
+"tmdb": true,
+"v": 3
+},
+"nominadas 41 premios goya a mejor direccion novel esta soledad": {
+"url": "",
+"fuente": "",
+"t": "2026-12-30",
+"titulo": "Nominadas 41 Premios Goya a Mejor Dirección Novel: ESTA SOLEDAD",
 "tmdb": true,
 "v": 3
 }

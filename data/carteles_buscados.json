@@ -4141,7 +4141,7 @@
 },
 "exiles|": {
 "url": "",
-"t": "2026-12-23"
+"t": "2026-12-31"
 },
 "mur murs|": {
 "url": "https://image.tmdb.org/t/p/w780/g57ALLWZU4XLE5coq9OWalTZBFF.jpg",
@@ -4149,7 +4149,7 @@
 },
 "meshes of the afternoon cry when it happens y get out of the car 16mm vo ingles sin subtitulos|": {
 "url": "",
-"t": "2026-12-23"
+"t": "2026-12-31"
 },
 "grandes exitos de la musica en el cine|": {
 "url": "",
@@ -4474,6 +4474,22 @@
 "rock n roll high school|1979|allan arkush joe dante": {
 "url": "https://image.tmdb.org/t/p/w780/kxoDBrtLqMsjMlfWb2caRRY92Xg.jpg",
 "t": "2026-12-30"
+},
+"this is spinal tap|1984|rob reiner": {
+"url": "https://image.tmdb.org/t/p/w780/b3lllDltoBws5uKZzBYVSjpjjJx.jpg",
+"t": "2026-12-31"
+},
+"nominadas mejor pelicula europea fjord|": {
+"url": "",
+"t": "2026-12-31"
+},
+"nominadas 41 premios goya arriba tutto|": {
+"url": "",
+"t": "2026-12-31"
+},
+"en barcelona nominadas 41 premios goya a mejor direccion novel corredora|": {
+"url": "",
+"t": "2026-12-31"
 }
 },
 "sonidos opticos": {
@@ -5785,6 +5801,30 @@
 "fuente": "",
 "t": "2026-12-30",
 "titulo": "Nominadas 41 Premios Goya a Mejor Dirección Novel: ESTA SOLEDAD",
+"tmdb": true,
+"v": 3
+},
+"nominadas mejor pelicula europea fjord": {
+"url": "",
+"fuente": "",
+"t": "2026-12-31",
+"titulo": "Nominadas Mejor Película Europea: FJORD",
+"tmdb": true,
+"v": 3
+},
+"nominadas 41 premios goya arriba tutto": {
+"url": "",
+"fuente": "",
+"t": "2026-12-31",
+"titulo": "Nominadas 41 Premios Goya: ARRIBA TUTTO",
+"tmdb": true,
+"v": 3
+},
+"en barcelona nominadas 41 premios goya a mejor direccion novel corredora": {
+"url": "",
+"fuente": "",
+"t": "2026-12-31",
+"titulo": "EN BARCELONA: Nominadas 41 Premios Goya a Mejor Dirección Novel: CORREDORA",
 "tmdb": true,
 "v": 3
 }

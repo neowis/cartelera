@@ -5659,5 +5659,35 @@
 "d": "2026-12-31",
 "anio": "",
 "v": 3
+},
+"https://www.cinetecamadrid.com/programacion/buenos-dias": {
+"t": "",
+"d": "2026-12-31"
+},
+"https://www.cinetecamadrid.com/programacion/doraemon-y-el-misterio-de-las-nubes": {
+"t": "",
+"d": "2026-12-31"
+},
+"https://www.cinetecamadrid.com/programacion/two-seasons-two-strangers": {
+"t": "",
+"d": "2026-12-31"
+},
+"tmdb|doraemon y el misterio de las nubes|": {
+"t": "Doraemon, Nobita y sus amigos utilizan uno de los increíbles inventos del gato cósmico para construir un reino en las nubes, con castillos, árboles y ríos. Lo que comienza como un divertido proyecto pronto se convierte en una aventura inesperada cuando descubren que el cielo está habitado por un grupo de misteriosos alienígenas. Estos amenazan con destruir a la humanidad debido al daño que los seres humanos causan al medioambiente. Para evitarlo, Doraemon y sus amigos deberán demostrar que todavía hay personas comprometidas con proteger el planeta y luchar por un futuro más sostenible. Una emocionante aventura llena de fantasía, amistad y conciencia ecológica.",
+"d": "2026-12-31",
+"anio": "1992",
+"v": 3
+},
+"tmdb|buenos dias|": {
+"t": "Japón, años 50. Como todos los días, los miembros de una familia se disponen a afrontar sus problemas, sueños y realidades. El padre, con los altibajos de su trabajo y las exigencias que impone la educación de los hijos. La madre, administrando los ingresos familiares y atendiendo a las múltiples complicaciones de la vida doméstica. Y los hijos obsesionados por tener televisión en casa, y uno de ellos enfrascado en sus estudios y angustiado por un defecto físico.",
+"d": "2026-12-31",
+"anio": "1959",
+"v": 3
+},
+"tmdb|two seasons two strangers|": {
+"t": "In summer, Nagisa and Natsuo meet by the sea. Their vacant gazes reflect each other as they exchange awkward words and wade into the rain-drenched ocean. In winter, Li, a screenwriter, travels to a snow-covered village. There, she finds a guesthouse run by Benzo.",
+"d": "2026-12-31",
+"anio": "2025",
+"v": 3
 }
 }

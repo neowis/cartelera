@@ -3854,7 +3854,7 @@
 },
 "https://www.cinetecamadrid.com/programacion/los-muppets-0": {
 "t": "",
-"d": "2026-12-02"
+"d": "2027-01-02"
 },
 "https://www.ecartelera.com/peliculas/i-want-your-sex/": {
 "t": "Toda la información sobre 'I Want Your Sex' (2026): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'I Want Your Sex'",
@@ -3862,7 +3862,7 @@
 },
 "https://www.golem.es/golem/pelicula/Club-Kid-(V.O.S.E.)": {
 "t": "",
-"d": "2026-12-02"
+"d": "2027-01-02"
 },
 "https://www.golem.es/golem/pelicula/Forqué.-El-oficio-de-hacer-cine": {
 "t": "",
@@ -5693,5 +5693,17 @@
 "https://www.ecartelera.com/peliculas/millennium-actress/": {
 "t": "Toda la información sobre 'Millennium Actress' (2001): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Millennium Actress'",
 "d": "2027-01-01"
+},
+"https://www.ecartelera.com/peliculas/la-quimera-del-oro/": {
+"t": "Toda la información sobre 'La quimera del oro' (1925): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'La quimera del oro'",
+"d": "2027-01-02"
+},
+"https://www.ecartelera.com/peliculas/lejos-de-los-arboles/": {
+"t": "Toda la información sobre 'Lejos de los árboles' (1972): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Lejos de los árboles'",
+"d": "2027-01-02"
+},
+"https://www.ecartelera.com/peliculas/vivir-la-tierra/": {
+"t": "Toda la información sobre 'Vivir la tierra' (2025): Tráiler, cartelera en cines, sinopsis, imágenes, reparto, críticas, curiosidades de 'Vivir la tierra'",
+"d": "2027-01-02"
 }
 }
